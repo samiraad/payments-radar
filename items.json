@@ -1,6 +1,125 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-11-30",
  "items": [
+  {
+   "id": "forbes-ai-black-friday-fewer-store-shoppers",
+   "title": "First AI-Enabled Black Friday Results In Fewer Store Shoppers, More Spending",
+   "url": "https://www.forbes.com/sites/pamdanziger/2026/11/29/first-ai-enabled-black-friday-results-in-fewer-store-shoppers-more-spending/",
+   "source": "Forbes",
+   "kind": "article",
+   "topic": "retail",
+   "published": "2026-11-29",
+   "added": "2026-11-30",
+   "summary": "Early results show store foot traffic falling again on Black Friday while overall spending rose, with observers crediting longer promotion windows and AI shopping tools for pulling research and buying online. For teams running checkout and payments, it signals load and fraud exposure continuing to shift toward digital and assisted channels even on the biggest in-store day.",
+   "tags": [
+    "black friday",
+    "foot traffic",
+    "ai shopping",
+    "omnichannel"
+   ]
+  },
+  {
+   "id": "cityam-ai-agents-testing-retailers-black-friday",
+   "title": "How AI agents are testing retailers on Black Friday",
+   "url": "https://www.cityam.com/how-ai-agents-are-testing-retailers-on-black-friday/",
+   "source": "City AM",
+   "kind": "news",
+   "topic": "fraud",
+   "published": "2026-11-27",
+   "added": "2026-11-30",
+   "summary": "Fraud vendors and security firms report that AI-driven shopping traffic has multiplied over the past year, alongside a steep jump in holiday-themed phishing and thousands of organized fraud rings probing retail sites, even as few consumers have actually let an agent complete a purchase. For risk teams, the gap between heavy automated traffic and light genuine agent buying makes separating legitimate agents from abusive bots one of the defining problems of this peak season.",
+   "tags": [
+    "agentic commerce",
+    "bots",
+    "holiday",
+    "fraud rings"
+   ]
+  },
+  {
+   "id": "pymnts-ai-stop-holiday-fraud-good-customers",
+   "title": "AI Helps Merchants Stop Holiday Fraud Without Losing Good Customers",
+   "url": "https://www.pymnts.com/cybersecurity/fraud-prevention/2026/ai-helps-merchants-stop-holiday-fraud-without-losing-good-customers/",
+   "source": "PYMNTS",
+   "kind": "article",
+   "topic": "fraud",
+   "published": "2026-11-27",
+   "added": "2026-11-30",
+   "summary": "The piece argues that wrongly rejected orders quietly drain holiday revenue, citing research in which most merchants rank balancing fraud prevention against customer experience as their hardest problem and many estimate a meaningful share of good orders get declined. It is a reminder that false-decline rates deserve the same measurement and tuning attention as fraud losses, especially when peak traffic shifts normal behavior baselines.",
+   "tags": [
+    "false declines",
+    "holiday",
+    "ml",
+    "conversion"
+   ]
+  },
+  {
+   "id": "thestreet-walmart-apple-pay-online-reversal",
+   "title": "Walmart quietly reverses major Apple Pay decision ahead of Black Friday",
+   "url": "https://www.thestreet.com/retail/walmart-quietly-reverses-major-apple-pay-decision-ahead-of-black-friday",
+   "source": "TheStreet",
+   "kind": "news",
+   "topic": "retail",
+   "published": "2026-11-25",
+   "added": "2026-11-30",
+   "summary": "Apple Pay reportedly vanished as an online checkout option at a major big-box retailer only weeks after it was added, with no official explanation and speculation ranging from a test to a deliberate pullback, while in-store tap-to-pay appears unaffected. It shows how wallet acceptance at large merchants remains a strategic, reversible choice shaped by cost and control, not just a technical integration.",
+   "tags": [
+    "wallets",
+    "apple pay",
+    "checkout",
+    "big-box"
+   ]
+  },
+  {
+   "id": "rhisac-holiday-threat-trends-ai-traffic",
+   "title": "RH-ISAC Report: Familiar Fraud Tactics Expected to Arrive Through AI-Driven Traffic This Holiday Season",
+   "url": "https://rhisac.org/press-release/rh-isac-report-familiar-fraud-tactics-expected-to-arrive-through-ai-driven-traffic-this-holiday-season/",
+   "source": "RH-ISAC",
+   "kind": "report",
+   "topic": "fraud",
+   "published": "2026-11-23",
+   "added": "2026-11-30",
+   "summary": "The retail and hospitality information-sharing group expects the main agentic-commerce risk this season to be established attacks such as card testing, account takeover and checkout skimming, simply routed through fast-growing AI-referred traffic. The takeaway for fraud engineers is that existing controls still apply, but signals that assume a human browser need rethinking as agent traffic becomes normal.",
+   "tags": [
+    "card testing",
+    "account takeover",
+    "agentic commerce",
+    "holiday"
+   ]
+  },
+  {
+   "id": "richmondfed-fednow-us-fast-payments",
+   "title": "FedNow and the Development of U.S. Fast Payments",
+   "url": "https://www.richmondfed.org/publications/research/economic_brief/2026/eb_26-28",
+   "source": "Federal Reserve Bank of Richmond",
+   "kind": "research",
+   "topic": "engineering",
+   "published": "2026-08-26",
+   "added": "2026-11-30",
+   "summary": "This economic brief compares the two U.S. instant payment rails on participation and volume, finding the newer Fed service still far behind the private network and attributing slow adoption to consumers already having fast-feeling alternatives. It is useful context for anyone weighing investment in real-time rails, showing where network effects and use cases are still missing.",
+   "tags": [
+    "fednow",
+    "rtp",
+    "real-time payments",
+    "research"
+   ]
+  },
+  {
+   "id": "fortinet-holiday-season-cyber-threats-2026",
+   "title": "Holiday Season Cyber Threats Report 2026",
+   "url": "https://www.fortinet.com/content/dam/fortinet/assets/threat-reports/threat-report-holiday-season-cyber-2026.pdf",
+   "source": "Fortinet FortiGuard Labs",
+   "kind": "report",
+   "topic": "fraud",
+   "published": "",
+   "added": "2026-11-30",
+   "summary": "FortiGuard Labs catalogs a wave of newly registered holiday-themed domains, a large volume of stealer-log credentials tied to major e-commerce platforms, and underground services selling card checkers, phishing kits and refund fraud. It gives fraud and security teams a concrete view of the tooling behind seasonal account takeover and card testing, useful for tuning detection and credential-stuffing defenses.",
+   "tags": [
+    "threat intel",
+    "stealer logs",
+    "phishing",
+    "refund fraud"
+   ]
+  },
   {
    "id": "thepaypers-uk-finance-fraud-losses-h1-2026",
    "title": "UK Finance: fraud losses rise to GBP 660 mln in first half of 2026",
