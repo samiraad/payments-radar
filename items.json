@@ -1,6 +1,123 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "items": [
+  {
+   "id": "businesstoday-rbi-kill-switch-payment-fraud-safeguards",
+   "title": "A kill switch for your bank account? Four safeguards RBI is exploring to curb digital payment fraud",
+   "url": "https://www.businesstoday.in/personal-finance/story/a-kill-switch-for-your-bank-account-four-safeguards-rbi-is-exploring-to-curb-digital-payment-fraud-570372-2026-12-01",
+   "source": "Business Today",
+   "kind": "news",
+   "topic": "fraud",
+   "published": "2026-12-01",
+   "added": "2026-12-01",
+   "summary": "India's central bank, in its latest payment systems report, lists four options against authorized push-payment scams: delayed credits, a trusted second approver for vulnerable customers' large transfers, caps on incoming credits to choke mule accounts, and a customer-controlled kill switch. These are concrete friction patterns for instant-payment systems that other markets and real-time rail operators are likely to study and copy.",
+   "tags": [
+    "app fraud",
+    "real-time payments",
+    "mule accounts",
+    "regulation"
+   ]
+  },
+  {
+   "id": "digitaltransactions-shoppers-lift-black-friday-sales",
+   "title": "Shoppers Lift E-Commerce and In-Store Black Friday Sales",
+   "url": "https://www.digitaltransactions.net/shoppers-lift-e-commerce-and-in-store-black-friday-sales/",
+   "source": "Digital Transactions",
+   "kind": "news",
+   "topic": "retail",
+   "published": "2026-11-30",
+   "added": "2026-12-01",
+   "summary": "Network spending data showed Black Friday retail sales up nearly 6% from last year, with online growth far outpacing stores, while a fraud vendor reported sharply higher transaction volume, near-record approval rates and a large share of orders touched in some way by AI shopping assistants. It gives payment and risk teams an early read on how peak-day traffic, approval performance and agent-assisted orders actually played out versus forecasts.",
+   "tags": [
+    "black friday",
+    "holiday spending",
+    "approval rates",
+    "agentic commerce"
+   ]
+  },
+  {
+   "id": "forbes-council-fraud-prevention-costs-good-customers",
+   "title": "When Fraud Prevention Costs You Good Customers: How To Vet Transactions In The Age Of AI",
+   "url": "https://www.forbes.com/councils/forbesbusinesscouncil/2026/11/30/when-fraud-prevention-costs-you-good-customers-how-to-vet-transactions-in-the-age-of-ai/",
+   "source": "Forbes",
+   "kind": "article",
+   "topic": "fraud",
+   "published": "2026-11-30",
+   "added": "2026-12-01",
+   "summary": "A fraud-prevention executive reports steep year-over-year jumps in account takeover, card testing and pickup-order fraud, and notes AI makes fake refund evidence easy to produce, while warning that blanket declines drive loyal customers away for good. The argument for contextual, per-transaction decisions over rigid rules is directly relevant to anyone tuning decline thresholds during the post-holiday returns season.",
+   "tags": [
+    "false declines",
+    "account takeover",
+    "card testing",
+    "returns fraud"
+   ]
+  },
+  {
+   "id": "abcnews-ap-cyber-monday-online-spending-record",
+   "title": "Cyber Monday could set a daily online spending record",
+   "url": "https://abcnews.com/US/wireStory/cyber-monday-set-daily-online-spending-record-shoppers-138524673",
+   "source": "ABC News (AP)",
+   "kind": "news",
+   "topic": "retail",
+   "published": "2026-11-29",
+   "added": "2026-12-01",
+   "summary": "Adobe projected US Cyber Monday online sales would pass $15 billion for the first time, following strong Thanksgiving and Black Friday totals, with higher prices driving much of the season's growth and more shoppers using AI tools to hunt for deals. Record single-day volume puts capacity planning, authorization performance and fraud screening under the heaviest load of the year for anyone running checkout systems.",
+   "tags": [
+    "cyber monday",
+    "holiday spending",
+    "ecommerce"
+   ]
+  },
+  {
+   "id": "eurasiareview-fincen-breach-financial-security",
+   "title": "Money Moves Faster Than The Warning: The FinCEN Breach And Global Financial Security",
+   "url": "https://www.eurasiareview.com/28112026-money-moves-faster-than-the-warning-the-fincen-breach-and-global-financial-security-analysis/",
+   "source": "Eurasia Review",
+   "kind": "article",
+   "topic": "fraud",
+   "published": "2026-11-28",
+   "added": "2026-12-01",
+   "summary": "This analysis looks at the recent unauthorized access to FinCEN systems and a disruption that kept some suspicious activity reports from reaching Treasury, along with the extended filing deadlines that followed. It is a reminder for fraud and compliance teams to reconcile filing acknowledgments and to plan for gaps when the reporting pipeline itself is the weak link.",
+   "tags": [
+    "fincen",
+    "sar filing",
+    "breach",
+    "compliance"
+   ]
+  },
+  {
+   "id": "paymentsdive-cap-one-payments-modernization",
+   "title": "Cap One pursues payments modernization",
+   "url": "https://www.paymentsdive.com/news/cap-one-pursues-payments-modernization/875673/",
+   "source": "Payments Dive",
+   "kind": "article",
+   "topic": "engineering",
+   "published": "2026-11-24",
+   "added": "2026-12-01",
+   "summary": "A large US bank's payments technology lead explains how it built its instant-payment connections fully on public cloud while ACH and wire systems are still being rebuilt, and how its AI fraud models decide within seconds while aiming to cut false positives. It is a useful reference for teams weighing cloud-native rail integration and the latency budget that real-time fraud scoring has to fit into.",
+   "tags": [
+    "real-time payments",
+    "cloud",
+    "fraud ml",
+    "modernization"
+   ]
+  },
+  {
+   "id": "prava-agentic-payments-november-2026",
+   "title": "Agentic payments in November 2026: what changed",
+   "url": "https://www.prava.space/blog/agentic-payments-november-2026",
+   "source": "Prava",
+   "kind": "blog",
+   "topic": "engineering",
+   "published": "2026-11-24",
+   "added": "2026-12-01",
+   "summary": "A vendor roundup of the month in agent-driven payments covers fast growth in agent browser traffic, benchmark results showing shopping agents frequently fail tasks yet still complete purchases, new AI wallets from major assistants, and large banks restricting or conditioning third-party agent access. Despite its promotional angle, it neatly collects the signals that matter for designing agent authentication, consent and dispute handling.",
+   "tags": [
+    "agentic commerce",
+    "ai agents",
+    "authentication"
+   ]
+  },
   {
    "id": "forbes-ai-black-friday-fewer-store-shoppers",
    "title": "First AI-Enabled Black Friday Results In Fewer Store Shoppers, More Spending",
