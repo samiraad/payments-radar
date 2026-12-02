@@ -1,6 +1,123 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "items": [
+  {
+   "id": "hackread-ai-assisted-campaign-737k-card-numbers",
+   "title": "AI-Assisted Cybercrime Campaign Stole 737,793 Payment Card Numbers",
+   "url": "https://hackread.com/ai-cybercrime-campaign-stole-payment-card-numbers/",
+   "source": "Hackread",
+   "kind": "news",
+   "topic": "fraud",
+   "published": "2026-12-01",
+   "added": "2026-12-02",
+   "summary": "Threat researchers describe a single attacker who used open-source autonomous penetration-testing tools to scan high-risk merchant sites, find upstream processors that still handled raw card data, and breach three of them through a mix of a known web framework flaw, SQL injection and leaked partner API keys. The case shows AI tooling compressing the reconnaissance-to-breach cycle for card theft, which raises the stakes on scoping raw PAN handling tightly, rotating partner credentials and watching for downstream card-testing spikes.",
+   "tags": [
+    "card data breach",
+    "ai attacks",
+    "processors",
+    "pci"
+   ]
+  },
+  {
+   "id": "paymentsdive-agentic-fraud-creeps-into-holidays",
+   "title": "Agentic fraud creeps into holidays",
+   "url": "https://www.paymentsdive.com/news/agentic-fraud-creeps-into-holidays/876008/",
+   "source": "Payments Dive",
+   "kind": "news",
+   "topic": "fraud",
+   "published": "2026-12-01",
+   "added": "2026-12-02",
+   "summary": "In an interview, a behavioral-biometrics fraud specialist explains that most AI shopping-agent traffic still reaches merchants by scraping pages rather than through dedicated agent channels, and expects AI-built phishing sites and agent-driven mass account opening this season. It highlights the split between merchants courting agent sales and banks wary of liability, a gap that risk teams have to bridge with policies for recognizing, permitting or blocking automated buyers.",
+   "tags": [
+    "agentic commerce",
+    "holiday fraud",
+    "bots",
+    "account opening"
+   ]
+  },
+  {
+   "id": "retaildive-cyber-monday-sales-electronics",
+   "title": "Cyber Monday raked in sales as shoppers sought out electronics",
+   "url": "https://www.retaildive.com/news/cyber-monday-sales-growth-electronics-purchases-shoppers/875993/",
+   "source": "Retail Dive",
+   "kind": "news",
+   "topic": "retail",
+   "published": "2026-12-01",
+   "added": "2026-12-02",
+   "summary": "Analytics firms report US online Cyber Monday spending grew close to ten percent to a record level, led by electronics, while AI-referred retail traffic nearly doubled year over year and converted noticeably better than other traffic. Record peak volume plus a fast-growing share of AI-referred and agent-assisted sessions is exactly the mix that tests authorization capacity, bot management and fraud models built on human browsing patterns.",
+   "tags": [
+    "cyber monday",
+    "holiday sales",
+    "ai traffic"
+   ]
+  },
+  {
+   "id": "thepaypers-mangopay-ato-bots-marketplace-fraud",
+   "title": "Mangopay: account takeover and bots drive marketplace fraud",
+   "url": "https://thepaypers.com/fraud-and-fincrime/news/mangopay-account-takeover-and-bots-drive-marketplace-fraud",
+   "source": "The Paypers",
+   "kind": "news",
+   "topic": "fraud",
+   "published": "2026-11-30",
+   "added": "2026-12-02",
+   "summary": "Fraud-engine data from a marketplace payments provider ranks account takeover and bot automation as the top platform threats this year, with screening volume up about half year over year and stolen marketplace accounts selling for a few dollars. Cheap stolen accounts and industrialized automation mean login, device and velocity signals matter as much as payment-time checks for anyone running multi-sided commerce.",
+   "tags": [
+    "account takeover",
+    "bots",
+    "marketplaces"
+   ]
+  },
+  {
+   "id": "stripe-global-money-management-platform",
+   "title": "Transcending Borders: Stripe's Global Money Management Platform",
+   "url": "https://stripe.dev/blog/transcending-borders-stripes-global-money-management-platform",
+   "source": "Stripe",
+   "kind": "blog",
+   "topic": "engineering",
+   "published": "2026-11-30",
+   "added": "2026-12-02",
+   "summary": "Stripe engineers describe a shared treasury layer that separates the logical balances and payout promises products expose from the physical bank-to-bank cash movements that back them, modeling money at rest as entity-, currency- and jurisdiction-scoped accounts and money in motion as rail-agnostic workflows with explicit states. The design pattern of idempotent state machines, built-in reversals and reconciliation behind a stable abstraction is a useful reference for any team trying to add new rails or regions without rewriting product code.",
+   "tags": [
+    "architecture",
+    "treasury",
+    "ledgers",
+    "idempotency"
+   ]
+  },
+  {
+   "id": "retailtechinnovationhub-sainsburys-sai-ai-self-checkout",
+   "title": "Sainsbury's and SAI to roll-out AI self-checkout technology across convenience store estate",
+   "url": "https://retailtechinnovationhub.com/home/2026/11/26/sainsburys-and-sai-to-roll-out-ai-self-checkout-technology-across-convenience-store-estate",
+   "source": "Retail Technology Innovation Hub",
+   "kind": "news",
+   "topic": "retail",
+   "published": "2026-11-26",
+   "added": "2026-12-02",
+   "summary": "A large UK grocer is extending camera-based self-checkout monitoring, which flags probable missed scans and nudges shoppers to fix them, from its supermarkets into its convenience stores after seeing high correction rates across millions of daily transactions. It is a concrete data point for grocers weighing whether computer vision can keep self-checkout viable instead of pulling it back over shrink.",
+   "tags": [
+    "self-checkout",
+    "grocery",
+    "computer vision",
+    "shrink"
+   ]
+  },
+  {
+   "id": "thepaypers-meta-muse-ai-agent-uk-retail",
+   "title": "Meta launches Muse AI agent in the UK with retail partners",
+   "url": "https://thepaypers.com/payments/news/meta-launches-muse-ai-agent-in-the-uk-with-retail-partners",
+   "source": "The Paypers",
+   "kind": "news",
+   "topic": "retail",
+   "published": "2026-11-25",
+   "added": "2026-12-02",
+   "summary": "Meta has launched a shopping and booking agent in the UK, available as an app and inside WhatsApp, that works with major grocery, electronics and travel brands, needs user approval before buying, and pays through existing stored-credential wallets. If the wallet or agent platform sits as merchant of record, retailers can lose sight of cardholder risk signals, so commerce and fraud teams need a plan for what data they still receive on agent-placed orders.",
+   "tags": [
+    "agentic commerce",
+    "wallets",
+    "grocery",
+    "uk"
+   ]
+  },
   {
    "id": "businesstoday-rbi-kill-switch-payment-fraud-safeguards",
    "title": "A kill switch for your bank account? Four safeguards RBI is exploring to curb digital payment fraud",
