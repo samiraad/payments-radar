@@ -1,6 +1,74 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "items": [
+  {
+   "id": "thepaypers-epc-ai-impersonation-reshaping-payment-fraud",
+   "title": "EPC report finds AI and impersonation are reshaping payment fraud",
+   "url": "https://thepaypers.com/fraud-and-fincrime/news/epc-report-finds-ai-and-impersonation-are-reshaping-payment-fraud",
+   "source": "The Paypers",
+   "kind": "news",
+   "topic": "fraud",
+   "published": "2026-12-03",
+   "added": "2026-12-03",
+   "summary": "The European Payments Council's 2026 threats and fraud trends report describes fraud chains that mix social engineering, generative-AI impersonation, mobile malware and misuse of genuine authentication across cards, wallets, instant payments and mule accounts. Because strong authentication alone no longer stops scams the customer approves, the report pushes real-time detection and cross-institution signal sharing as the controls that matter most.",
+   "tags": [
+    "impersonation scams",
+    "instant payments",
+    "europe",
+    "information sharing"
+   ]
+  },
+  {
+   "id": "pymnts-fis-adyen-congress-ai-liability-scam-warnings",
+   "title": "FIS and Adyen Press Congress on AI Liability and Scam Warnings",
+   "url": "https://www.pymnts.com/legal/2026/fis-and-adyen-press-congress-on-ai-liability-and-scam-warnings/",
+   "source": "PYMNTS",
+   "kind": "news",
+   "topic": "fraud",
+   "published": "2026-12-02",
+   "added": "2026-12-03",
+   "summary": "At a House Financial Services hearing, payments and banking witnesses debated who bears the loss when an AI agent makes a purchase the customer did not authorize, with most favoring existing network rules plus targeted definitional updates, and one urged easier scam-signal sharing between platforms, processors and banks. The direction of this debate will shape dispute rights and liability allocation for agent-initiated transactions, which in turn determines what evidence risk systems need to capture.",
+   "tags": [
+    "agentic liability",
+    "disputes",
+    "regulation",
+    "scam signals"
+   ]
+  },
+  {
+   "id": "thepaypers-aws-agentcore-payments-shopping-agent-checkout",
+   "title": "AWS adds checkout to shopping agents with AgentCore payments",
+   "url": "https://thepaypers.com/payments/news/aws-adds-checkout-to-shopping-agents-with-agentcore-payments",
+   "source": "The Paypers",
+   "kind": "news",
+   "topic": "engineering",
+   "published": "2026-12-01",
+   "added": "2026-12-03",
+   "summary": "AWS extended its agent platform with APIs that let merchant-hosted shopping agents complete checkout through major payment providers, with buyer approval of items and totals recorded in a signed log the agent cannot alter and card details captured in the provider's own form. The design is a concrete pattern for keeping credentials away from agents and producing tamper-evident consent records that can later support disputes and fraud review.",
+   "tags": [
+    "agentic commerce",
+    "checkout",
+    "consent",
+    "credentials"
+   ]
+  },
+  {
+   "id": "paymentsjournal-toss-biometric-payments-coffee-shops",
+   "title": "South Korea's Toss to Test Biometric Payments at Coffee Shops",
+   "url": "https://www.paymentsjournal.com/south-koreas-toss-to-test-biometric-payments-at-coffee-shops/",
+   "source": "PaymentsJournal",
+   "kind": "news",
+   "topic": "retail",
+   "published": "2026-11-30",
+   "added": "2026-12-03",
+   "summary": "Toss is reportedly in talks to place facial-recognition self-service kiosks across a large coffee chain, building on a face-pay service whose registrations grew more than twentyfold in a year. It is a sizable real-world test of biometric checkout at self-service points, offering lessons on enrollment friction, credential binding and presentation-attack risk for any retailer weighing similar kiosks.",
+   "tags": [
+    "biometrics",
+    "self-checkout",
+    "kiosks",
+    "south korea"
+   ]
+  },
   {
    "id": "hackread-ai-assisted-campaign-737k-card-numbers",
    "title": "AI-Assisted Cybercrime Campaign Stole 737,793 Payment Card Numbers",
