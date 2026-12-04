@@ -1,6 +1,140 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "items": [
+  {
+   "id": "thepaypers-eu-econ-backs-psd3-psr",
+   "title": "EU Parliament committee backs PSD3 and PSR ahead of plenary vote",
+   "url": "https://thepaypers.com/regulations/news/eu-parliament-committee-backs-psd3-and-psr-ahead-of-plenary-vote",
+   "source": "The Paypers",
+   "kind": "news",
+   "topic": "fraud",
+   "published": "2026-12-04",
+   "added": "2026-12-04",
+   "summary": "A European Parliament committee approved the new Payment Services Regulation and PSD3 by wide margins, setting up a plenary vote later this month, with most rules applying from late 2028. Next-day refund deadlines for unauthorised transactions, with carve-outs for suspected fraud, will shape how European payment providers design their fraud operations and dispute workflows.",
+   "tags": [
+    "psd3",
+    "psr",
+    "regulation",
+    "refunds"
+   ]
+  },
+  {
+   "id": "digitaltransactions-cyber-week-fraud-card-orders-visa-60",
+   "title": "Cyber Week Fraud Higher with Card-Based Orders; Visa Says It Blocked 60% More Fraud",
+   "url": "https://www.digitaltransactions.net/cyber-week-fraud-higher-with-card-based-orders-visa-says-it-blocked-60-more-fraud/",
+   "source": "Digital Transactions",
+   "kind": "news",
+   "topic": "fraud",
+   "published": "2026-12-03",
+   "added": "2026-12-04",
+   "summary": "Holiday-weekend screening data shows online card orders were declined or pushed to review far more often than wallet-based orders, while a major card network reported sharply higher blocked fraud value than last year. For risk teams it is a reminder that payment method is a strong risk signal and that a lower decline rate does not by itself mean attacks are easing.",
+   "tags": [
+    "cyber week",
+    "card-not-present",
+    "wallets",
+    "fraud rates"
+   ]
+  },
+  {
+   "id": "paymentsdive-fednow-adds-cross-border-option",
+   "title": "FedNow adds cross-border option",
+   "url": "https://www.paymentsdive.com/news/fednow-adds-cross-border-option/876286/",
+   "source": "Payments Dive",
+   "kind": "news",
+   "topic": "engineering",
+   "published": "2026-12-03",
+   "added": "2026-12-04",
+   "summary": "The Federal Reserve finalized a rule allowing banks and credit unions to route international payments through intermediaries on its instant payment service, which until now only supported domestic transfers. It widens what can be built on U.S. real-time rails and raises new questions about screening and fraud controls for instant cross-border flows.",
+   "tags": [
+    "fednow",
+    "real-time payments",
+    "cross-border"
+   ]
+  },
+  {
+   "id": "thepaypers-resilient-pos-connectivity-europe",
+   "title": "When the connection drops: building resilient POS connectivity in Europe",
+   "url": "https://thepaypers.com/payments/interviews/when-the-connection-drops-building-resilient-pos-connectivity-in-europe",
+   "source": "The Paypers",
+   "kind": "article",
+   "topic": "engineering",
+   "published": "2026-12-03",
+   "added": "2026-12-04",
+   "summary": "An IoT connectivity specialist explains that offline card acceptance keeps sales going during outages but does not fix why cellular terminals lose their link, pointing to roaming SIM restrictions and hard-to-diagnose modem and software faults. Teams responsible for in-store payments uptime get a practical checklist around multi-network access, reconnection speed and fault visibility.",
+   "tags": [
+    "pos",
+    "resilience",
+    "offline payments",
+    "connectivity"
+   ]
+  },
+  {
+   "id": "paymentsdive-how-paypal-is-wooing-merchants",
+   "title": "How PayPal is wooing merchants",
+   "url": "https://www.paymentsdive.com/news/how-paypal-is-wooing-merchants/876278/",
+   "source": "Payments Dive",
+   "kind": "news",
+   "topic": "retail",
+   "published": "2026-12-03",
+   "added": "2026-12-04",
+   "summary": "PayPal executives described a push to win back large merchants by smoothing logins, improving how its buttons and pay-later options appear at checkout, and funding co-marketing, starting with top U.S. retailers and expanding to Europe in 2027. It signals continued competition over checkout placement and conversion that merchants can use when negotiating wallet terms.",
+   "tags": [
+    "paypal",
+    "checkout",
+    "wallets",
+    "merchants"
+   ]
+  },
+  {
+   "id": "thepaypers-psr-visa-mastercard-uk-card-profitability",
+   "title": "PSR requires Mastercard and Visa to report UK card profitability",
+   "url": "https://thepaypers.com/regulations/news/psr-requires-mastercard-and-visa-to-report-uk-card-profitability",
+   "source": "The Paypers",
+   "kind": "news",
+   "topic": "retail",
+   "published": "2026-12-03",
+   "added": "2026-12-04",
+   "summary": "The UK payments regulator will require the two big card networks to file detailed financial statements on their UK card businesses, following a review that found weak competition over scheme and processing fees. More transparency on network economics could feed future fee interventions that affect merchant acceptance costs.",
+   "tags": [
+    "scheme fees",
+    "regulation",
+    "uk",
+    "card networks"
+   ]
+  },
+  {
+   "id": "digitaltransactions-card-compliant-gift-card-stop-fraudsters",
+   "title": "Card Compliant Issues a Gift Card Geared to Stop Fraudsters",
+   "url": "https://www.digitaltransactions.net/card-compliant-issues-a-gift-card-geared-to-stop-fraudsters/",
+   "source": "Digital Transactions",
+   "kind": "news",
+   "topic": "retail",
+   "published": "2026-12-02",
+   "added": "2026-12-04",
+   "summary": "A small issuer launched a closed-loop gift card that keeps its number on an embedded chip instead of printing it, aiming to defeat card tampering and scams that push victims to read out gift card codes. Gift card draining and scam cash-outs remain a costly problem at retail, and hiding the number is one physical-design answer worth watching.",
+   "tags": [
+    "gift cards",
+    "scams",
+    "card design"
+   ]
+  },
+  {
+   "id": "arxiv-3ds-oracle-bin-attack",
+   "title": "The 3DS Oracle: BIN Attack via the Network",
+   "url": "https://arxiv.org/abs/2610.32206",
+   "source": "arXiv",
+   "kind": "research",
+   "topic": "fraud",
+   "published": "2026-10-26",
+   "added": "2026-12-04",
+   "summary": "Researchers argue that some browser-based 3-D Secure integrations reveal account state to the client before authorization, letting attackers separate live card numbers from invalid ones in a BIN range. Anyone running 3DS flows should check what their pre-authorization responses expose, since that signal can quietly power card testing.",
+   "tags": [
+    "3ds",
+    "card testing",
+    "bin attack",
+    "authentication"
+   ]
+  },
   {
    "id": "thepaypers-epc-ai-impersonation-reshaping-payment-fraud",
    "title": "EPC report finds AI and impersonation are reshaping payment fraud",
