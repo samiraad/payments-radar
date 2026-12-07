@@ -1,6 +1,107 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-07",
  "items": [
+  {
+   "id": "securityaffairs-operation-silent-payout-265k",
+   "title": "Operation Silent Payout: hackers steal $265,000 through legitimate payment systems",
+   "url": "https://securityaffairs.com/204654/cyber-crime/operation-silent-payout-hackers-steal-265000-through-legitimate-payment-systems.html",
+   "source": "Security Affairs",
+   "kind": "news",
+   "topic": "fraud",
+   "published": "2026-12-04",
+   "added": "2026-12-07",
+   "summary": "Researchers traced a Latin American campaign that paired hijacked SMS gateways and phishing kits with a stolen signing key and mutual-TLS certificate to push dozens of unauthorized payouts through a Chilean banking rail, after attackers crossed from a processor's test environment into production. It is a sharp reminder that payout APIs are only as safe as their key management, environment separation and anomaly monitoring, and that SMS one-time codes remain a weak link.",
+   "tags": [
+    "payouts",
+    "ato",
+    "otp-interception",
+    "key-management"
+   ]
+  },
+  {
+   "id": "paymentsdive-bnpl-use-surges-holiday-retail",
+   "title": "BNPL use surges for holiday retail",
+   "url": "https://www.paymentsdive.com/news/bnpl-use-surges-for-holiday-retail/876380/",
+   "source": "Payments Dive",
+   "kind": "news",
+   "topic": "retail",
+   "published": "2026-12-04",
+   "added": "2026-12-07",
+   "summary": "Pay-later spending grew modestly over the Thanksgiving-to-Cyber Monday stretch, hitting a single-day record on Cyber Monday, while some providers reported slower volume growth than a year ago and signs of consumers stacking multiple loans. For checkout and risk teams, installment options are now a steady peak-season tender with their own credit, dispute and stacking risks to watch.",
+   "tags": [
+    "bnpl",
+    "holiday",
+    "checkout"
+   ]
+  },
+  {
+   "id": "nydfs-rfi-consumer-facing-agentic-ai",
+   "title": "Request for Information Regarding Consumer-Facing Agentic AI",
+   "url": "https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI",
+   "source": "New York State Department of Financial Services",
+   "kind": "report",
+   "topic": "fraud",
+   "published": "2026-12-03",
+   "added": "2026-12-07",
+   "summary": "New York's financial regulator is asking firms how AI agents acting for consumers prove they were authorized, how that consent is recorded, whether agent actions can be told apart from human ones, and how agent-driven scams and unauthorized actions are stopped, with responses due in February 2027. The questions read like an early checklist for anyone building agent checkout, delegated credentials or fraud controls for agent traffic.",
+   "tags": [
+    "agentic-commerce",
+    "regulation",
+    "authorization",
+    "scams"
+   ]
+  },
+  {
+   "id": "reuters-central-banks-payments-outage-omfif-study",
+   "title": "Central banks concerned about global payments systems attacks, study shows",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-01/central-banks-concerned-about-global-payments-systems-attacks-study",
+   "source": "Reuters (via Kitco)",
+   "kind": "news",
+   "topic": "engineering",
+   "published": "2026-12-01",
+   "added": "2026-12-07",
+   "summary": "A survey of 25 central banks by OMFIF and Giesecke+Devrient found most would view a day-long collapse of core payment systems as a serious stability threat, yet very few expect offline payments to be widely usable if it happened. For teams running payment infrastructure, it underlines how thin degraded-mode and offline fallbacks remain, and how cyber, AI and quantum risks are pushing resilience up the policy agenda.",
+   "tags": [
+    "resilience",
+    "outages",
+    "offline-payments",
+    "central-banks"
+   ]
+  },
+  {
+   "id": "thepaypers-papa-johns-truelayer-lloyds-agentic-pay-by-bank",
+   "title": "Papa John's, TrueLayer, and Lloyds pilot agentic Pay by Bank payments",
+   "url": "https://thepaypers.com/payments/news/papa-johns-truelayer-and-lloyds-pilot-agentic-pay-by-bank-payments",
+   "source": "The Paypers",
+   "kind": "news",
+   "topic": "engineering",
+   "published": "2026-11-30",
+   "added": "2026-12-07",
+   "summary": "In the UK regulator's sandbox, an ordering agent paid from a customer's bank account under a one-time mandate with spending limits that the bank enforces on each agent-initiated payment, so the agent never holds credentials. It offers a concrete account-to-account design for agent payments, with limits and revocation living at the bank rather than inside the agent or the merchant.",
+   "tags": [
+    "agentic-commerce",
+    "open-banking",
+    "pay-by-bank",
+    "mandates"
+   ]
+  },
+  {
+   "id": "nmi-card-testing-holiday-fraud",
+   "title": "Card Testing: The Holiday Fraud Hiding in Plain Sight",
+   "url": "https://www.nmi.com/blog/card-testing-holiday-fraud/",
+   "source": "NMI",
+   "kind": "blog",
+   "topic": "fraud",
+   "published": "",
+   "added": "2026-12-07",
+   "summary": "This practitioner post explains how automated card-testing runs blend into peak-season volume and lists the signals that give them away, such as bursts of tiny authorizations and climbing decline rates, along with velocity, bot and verification controls. It is a useful refresher on watching declines as closely as approvals, since card testing costs fees, disputes and network scrutiny long before the stolen cards are cashed out.",
+   "tags": [
+    "card-testing",
+    "bots",
+    "velocity",
+    "holiday"
+   ]
+  },
   {
    "id": "thepaypers-eu-econ-backs-psd3-psr",
    "title": "EU Parliament committee backs PSD3 and PSR ahead of plenary vote",
