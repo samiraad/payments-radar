@@ -1,6 +1,125 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "items": [
+  {
+   "id": "thepaypers-octopus-cyberattack-fps-payee-records",
+   "title": "Octopus says cyberattack exposed 600,000 FPS payee records",
+   "url": "https://thepaypers.com/fraud-and-fincrime/news/octopus-says-cyberattack-exposed-around-600000-fps-payee-records",
+   "source": "The Paypers",
+   "kind": "news",
+   "topic": "fraud",
+   "published": "2026-12-08",
+   "added": "2026-12-08",
+   "summary": "Hong Kong payment operator Octopus disclosed that attackers reached about 600,000 payee records, including names, institution names and phone numbers, through its connection to the local Faster Payment System, though no funds or credentials were reported taken. Leaked payee directories are prime fuel for impersonation and push-payment scams, so operators of instant-payment integrations should treat lookup and alias data as sensitive and rate-limit or monitor access to it.",
+   "tags": [
+    "data breach",
+    "faster payments",
+    "app scams",
+    "hong kong"
+   ]
+  },
+  {
+   "id": "paymentsjournal-android-nfc-attacks-contactless-security",
+   "title": "Android Bolsters Contactless Security Amid Rise in NFC Attacks",
+   "url": "https://www.paymentsjournal.com/android-bolsters-contactless-security-amid-rise-in-nfc-attacks/",
+   "source": "PaymentsJournal",
+   "kind": "news",
+   "topic": "fraud",
+   "published": "2026-12-07",
+   "added": "2026-12-08",
+   "summary": "The first Android 18 beta introduces per-app NFC permissions for software that reads contactless cards, aimed at relay attacks where malware forwards a victim's tapped card data to a fraudster's terminal or ATM. Teams running card-present and wallet risk should expect relay-style fraud patterns to keep growing until the release lands in 2027 and plan detection for tap transactions that originate far from the cardholder's device.",
+   "tags": [
+    "nfc relay",
+    "contactless",
+    "mobile malware",
+    "android"
+   ]
+  },
+  {
+   "id": "paymentsjournal-regulators-balk-ai-agent-liability",
+   "title": "Regulators Balk as Banks Shift AI Agent Liability to Consumers",
+   "url": "https://www.paymentsjournal.com/regulators-balk-as-banks-shift-ai-agent-liability-to-consumers/",
+   "source": "PaymentsJournal",
+   "kind": "article",
+   "topic": "fraud",
+   "published": "2026-12-07",
+   "added": "2026-12-08",
+   "summary": "Some large banks have added account terms that put customers on the hook for losses caused by AI agents they authorize, and a California consumer-protection regulator is questioning whether that goes too far. How liability for agent-initiated purchases gets settled will shape dispute rules, authentication requirements and the evidence that merchants and issuers must capture when an agent transacts.",
+   "tags": [
+    "agentic commerce",
+    "liability",
+    "disputes",
+    "regulation"
+   ]
+  },
+  {
+   "id": "pymnts-jpmorganchase-embed-chase-cards-ai-agents",
+   "title": "JPMorganChase Talks With Tech Firms to Embed Chase Cards in AI Agents",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/jpmorganchase-talks-with-tech-firms-to-embed-chase-cards-in-ai-agents/",
+   "source": "PYMNTS",
+   "kind": "news",
+   "topic": "engineering",
+   "published": "2026-12-07",
+   "added": "2026-12-08",
+   "summary": "A large card issuer is reportedly negotiating direct integrations so major AI assistants can transact with its cards after the cardholder verifies identity in the bank's own app. Direct issuer-to-agent links would move identity verification, approval decisions and dispute visibility toward the issuer, which changes how agent checkout flows and credential provisioning will need to be built.",
+   "tags": [
+    "agentic payments",
+    "issuers",
+    "credentials",
+    "wallets"
+   ]
+  },
+  {
+   "id": "paymentsdive-apple-maneuvers-wallet-lawsuit",
+   "title": "Apple maneuvers in wallet lawsuit",
+   "url": "https://www.paymentsdive.com/news/apple-maneuvers-in-wallet-lawsuit/876553/",
+   "source": "Payments Dive",
+   "kind": "news",
+   "topic": "retail",
+   "published": "2026-12-07",
+   "added": "2026-12-08",
+   "summary": "An appeals court declined to hear Apple's challenge to class certification in a credit union antitrust case over Apple Pay fees, leaving roughly 6,500 institutions in the class ahead of a trial set for late 2027. The case could reshape the economics of mobile wallets at checkout, including the fees issuers pay and how open NFC access becomes for competing wallets.",
+   "tags": [
+    "apple pay",
+    "antitrust",
+    "mobile wallets",
+    "issuer fees"
+   ]
+  },
+  {
+   "id": "paymentsdive-mastercard-clutches-cap-one-cards",
+   "title": "Mastercard clutches Cap One cards",
+   "url": "https://www.paymentsdive.com/news/mastercard-clutches-cap-one-cards/876576/",
+   "source": "Payments Dive",
+   "kind": "news",
+   "topic": "retail",
+   "published": "2026-12-07",
+   "added": "2026-12-08",
+   "summary": "After moving its debit portfolio onto the Discover network it acquired, Capital One appears to be testing Discover-branded credit cards, while Mastercard says it is working to keep the bank's credit volume. A meaningful shift of card volume to a third network affects merchant acceptance costs, routing logic and network-specific rules that checkout and acquiring systems must handle.",
+   "tags": [
+    "card networks",
+    "discover",
+    "network routing",
+    "issuers"
+   ]
+  },
+  {
+   "id": "pymnts-quantum-risk-banks-payment-partners",
+   "title": "Quantum Risk Puts Banks' Payment Partners Under Scrutiny",
+   "url": "https://www.pymnts.com/cybersecurity/2026/quantum-risk-puts-banks-payment-partners-under-scrutiny/",
+   "source": "PYMNTS",
+   "kind": "news",
+   "topic": "engineering",
+   "published": "2026-12-03",
+   "added": "2026-12-08",
+   "summary": "New York's financial regulator issued an advisory urging regulated firms to inventory cryptography that future quantum computers could break and to examine what their processors and other vendors are doing about it, alongside similar pressure from federal and European supervisors. Payment platforms will increasingly be asked to show a crypto inventory and post-quantum migration plan for keys, TLS and HSM-backed flows, so starting that inventory now avoids a rushed retrofit.",
+   "tags": [
+    "post-quantum",
+    "cryptography",
+    "third-party risk",
+    "regulation"
+   ]
+  },
   {
    "id": "securityaffairs-operation-silent-payout-265k",
    "title": "Operation Silent Payout: hackers steal $265,000 through legitimate payment systems",
