@@ -1,6 +1,140 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "items": [
+  {
+   "id": "fintechglobal-sumsub-verification-of-payee-sepa",
+   "title": "Sumsub targets SEPA payment fraud with Verification of Payee",
+   "url": "https://fintech.global/2026/12/09/sumsub-targets-sepa-payment-fraud-with-verification-of-payee/",
+   "source": "FinTech Global",
+   "kind": "news",
+   "topic": "fraud",
+   "published": "2026-12-09",
+   "added": "2026-12-09",
+   "summary": "An identity-verification vendor now checks recipient names against IBANs at onboarding or when payout details change, flagging mismatches before eligible SEPA transfers are sent. With the EU instant payments rules already mandating payee checks, name-matching is becoming a standard control in account-to-account flows and a useful signal for spotting mule accounts and redirected payouts.",
+   "tags": [
+    "verification of payee",
+    "sepa",
+    "a2a",
+    "mule accounts"
+   ]
+  },
+  {
+   "id": "paymentsdive-how-to-trust-ai-agent-payments",
+   "title": "How to trust AI agent payments",
+   "url": "https://www.paymentsdive.com/news/how-to-trust-ai-agent-payments/876660/",
+   "source": "Payments Dive",
+   "kind": "news",
+   "topic": "fraud",
+   "published": "2026-12-08",
+   "added": "2026-12-09",
+   "summary": "An Oliver Wyman payments partner argues the holiday season will stress-test agent-initiated purchases, with liability still unsettled and stopgaps like issuer and platform guarantees filling the gap until rules, policy or litigation catch up. For risk and disputes teams, the key problem is that authorization data still cannot reliably show when an agent started a purchase, which makes scoring and chargeback handling for these orders guesswork for now.",
+   "tags": [
+    "agentic commerce",
+    "liability",
+    "disputes"
+   ]
+  },
+  {
+   "id": "thepaypers-razorpay-curlec-breach-ipo-filing",
+   "title": "Razorpay discloses USD 5.2 mln Curlec breach in IPO filing",
+   "url": "https://thepaypers.com/fraud-and-fincrime/news/razorpay-discloses-usd-52-mln-curlec-breach-in-ipo-filing",
+   "source": "The Paypers",
+   "kind": "news",
+   "topic": "fraud",
+   "published": "2026-12-08",
+   "added": "2026-12-09",
+   "summary": "A prospectus filing reveals that an attacker took over a merchant account at a Malaysian payout subsidiary and diverted about USD 5.2 million, while a separate incident in India saw payouts slip through because a test environment had weak access controls. Both cases show that payout and disbursement paths, along with non-production systems, deserve the same access controls, step-up authentication and monitoring as the acceptance side.",
+   "tags": [
+    "payouts",
+    "account takeover",
+    "breach",
+    "access control"
+   ]
+  },
+  {
+   "id": "thepaypers-pnc-instant-payments-now-stablecoins-later",
+   "title": "The Banking View | Instant payments now, stablecoins later? PNC's Sarah Billings on what's next",
+   "url": "https://thepaypers.com/payments/interviews/the-banking-view-instant-payments-now-stablecoins-later-pncs-sarah-billings-on-whats-next",
+   "source": "The Paypers",
+   "kind": "article",
+   "topic": "engineering",
+   "published": "2026-12-08",
+   "added": "2026-12-09",
+   "summary": "A large US bank describes routing each payment automatically between RTP and FedNow, with real-time volume up more than 30 percent and average values rising since network limits went to USD 10 million. It is a useful read on dual-rail routing and on why irrevocable instant payments need account verification and scam controls built in from the start rather than bolted on.",
+   "tags": [
+    "real-time payments",
+    "fednow",
+    "rtp",
+    "routing"
+   ]
+  },
+  {
+   "id": "pymnts-paypal-checkout-may-stop-being-last-step",
+   "title": "PayPal Says Checkout May Stop Being the Last Step in Shopping",
+   "url": "https://www.pymnts.com/commerce/ecommerce/2026/paypal-says-checkout-may-stop-being-the-last-step-in-shopping/",
+   "source": "PYMNTS",
+   "kind": "news",
+   "topic": "retail",
+   "published": "2026-12-08",
+   "added": "2026-12-09",
+   "summary": "A wallet provider executive says merchants are shifting attention from checkout conversion toward acquisition and loyalty, with installment offers moving earlier into product pages and AI shopping agents shrinking the role of the checkout page. For commerce teams, that pushes payment trust, purchase authorization and dispute handling upstream into discovery and agent channels.",
+   "tags": [
+    "checkout",
+    "bnpl",
+    "agentic commerce",
+    "loyalty"
+   ]
+  },
+  {
+   "id": "pymnts-walmart-higher-conversion-ai-shoppers",
+   "title": "Walmart Sees Higher Conversion Rates From AI Shoppers and an Opening to Gain Share",
+   "url": "https://www.pymnts.com/news/retail/2026/walmart-sees-higher-conversion-rates-from-ai-shoppers-and-an-opening-to-gain-share/",
+   "source": "PYMNTS",
+   "kind": "news",
+   "topic": "retail",
+   "published": "2026-12-08",
+   "added": "2026-12-09",
+   "summary": "A big-box retailer reports that shoppers arriving via AI assistants convert at higher rates than its historical norm, because comparison shopping happens before they reach the store, and it is working to keep merchant-of-record status and customer data on those sales. It shows why large retailers are opening up to outside agents and why controlling the payment and customer relationship in agent-referred orders matters.",
+   "tags": [
+    "ai shopping agents",
+    "conversion",
+    "merchant of record"
+   ]
+  },
+  {
+   "id": "ffnews-chainalysis-buys-gen-labs-ai-agent-payments",
+   "title": "Chainalysis Buys Gen Labs to Police Payments Made by AI Agents",
+   "url": "https://ffnews.com/news/chainalysis-buys-gen-labs-to-police-payments-made-by-ai-agents",
+   "source": "FF News",
+   "kind": "news",
+   "topic": "engineering",
+   "published": "2026-12-07",
+   "added": "2026-12-09",
+   "summary": "A blockchain analytics firm has acquired a startup that builds crypto payment rails for AI agents, in a reported deal of around USD 100 million, as machine-to-machine payments over protocols such as x402 climb into the hundreds of millions. The move signals that screening agent-to-agent transfers before settlement, rather than tracing funds afterward, is becoming an infrastructure concern for anyone building agent payment flows.",
+   "tags": [
+    "agentic payments",
+    "x402",
+    "stablecoins",
+    "aml"
+   ]
+  },
+  {
+   "id": "thepaypers-bringing-local-payments-into-agentic-commerce",
+   "title": "Bringing local payments into agentic commerce",
+   "url": "https://thepaypers.com/payments/interviews/bringing-local-payments-into-agentic-commerce",
+   "source": "The Paypers",
+   "kind": "article",
+   "topic": "engineering",
+   "published": "2026-12-07",
+   "added": "2026-12-09",
+   "summary": "A payments CTO who chairs an industry council on local methods in agent commerce explains how out-of-band bank-app approval, scheme-enforced mandates and signed evidence of the shopper instruction and basket can let agents pay without ever holding credentials. It offers a concrete checklist for engineers: machine-readable checkout, solid handling of pending and timeout states, evidence logging, and tracking protocols such as UCP and AP2.",
+   "tags": [
+    "agentic commerce",
+    "local payment methods",
+    "mandates",
+    "protocols"
+   ]
+  },
   {
    "id": "thepaypers-octopus-cyberattack-fps-payee-records",
    "title": "Octopus says cyberattack exposed 600,000 FPS payee records",
