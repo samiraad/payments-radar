@@ -1,6 +1,108 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "items": [
+  {
+   "id": "paymentsdive-merchants-back-illinois-card-law",
+   "title": "Merchants back Illinois card law",
+   "url": "https://www.paymentsdive.com/news/merchants-back-illinois-card-law/876805/",
+   "source": "Payments Dive",
+   "kind": "news",
+   "topic": "retail",
+   "published": "2026-12-09",
+   "added": "2026-12-10",
+   "summary": "Retail and food trade groups, consumer advocates and a senior senator filed amicus briefs asking a federal appeals court to revive the Illinois law barring interchange on the tax and tip portions of card sales, with oral arguments set for late January and the law's start pushed to mid-2027. The outcome decides whether merchants and processors must build transaction-level fee carve-outs and how far federal preemption shields card networks from state fee rules.",
+   "tags": [
+    "interchange",
+    "swipe fees",
+    "litigation",
+    "regulation"
+   ]
+  },
+  {
+   "id": "mdpi-agentic-ai-payments-survey-architectures-safeguards",
+   "title": "Agentic AI in Payments and Financial Transactions: A Survey of Architectures, Safeguards and Open Problems",
+   "url": "https://www.mdpi.com/2079-9292/15/24/5782",
+   "source": "Electronics (MDPI)",
+   "kind": "research",
+   "topic": "engineering",
+   "published": "2026-12-09",
+   "added": "2026-12-10",
+   "summary": "This peer-reviewed survey maps agent payment protocols and network programs against a four-part taxonomy of autonomy, transaction authority, guarantee mechanism and failure surface, drawing on 61 sources. It finds that idempotency, finality and reconciliation for agent-initiated payments still rest on convention rather than design, and that mandates, agent identity and liability remain unsettled, giving builders a useful checklist of gaps to close.",
+   "tags": [
+    "agentic commerce",
+    "research",
+    "protocols",
+    "idempotency"
+   ]
+  },
+  {
+   "id": "paymentsdive-fiserv-speeds-up-walmart-payments",
+   "title": "Fiserv speeds up Walmart payments",
+   "url": "https://www.paymentsdive.com/news/fiserv-speeds-up-walmart-payments/876692/",
+   "source": "Payments Dive",
+   "kind": "news",
+   "topic": "retail",
+   "published": "2026-12-08",
+   "added": "2026-12-10",
+   "summary": "A large US retailer now offers real-time pay-by-bank for online and in-app orders through a processor's debit network, replacing a slower ACH-based option that took up to three days to settle. It is a concrete test of whether instant account-to-account rails can pull checkout volume away from cards, and teams building checkout, routing and fraud controls for bank-funded payments should watch adoption closely.",
+   "tags": [
+    "pay-by-bank",
+    "real-time payments",
+    "checkout",
+    "interchange"
+   ]
+  },
+  {
+   "id": "yahoo-pa-lidl-ai-cameras-self-checkouts-70-stores",
+   "title": "Lidl installing AI cameras at self-checkouts in 70 UK stores to spot what's in your basket",
+   "url": "https://uk.news.yahoo.com/lidl-installing-ai-cameras-self-212009671.html",
+   "source": "PA Media via Yahoo News UK",
+   "kind": "news",
+   "topic": "retail",
+   "published": "2026-12-08",
+   "added": "2026-12-10",
+   "summary": "A discount grocer is spending about 120 million pounds to refit more than 70 UK stores, adding self-checkouts with built-in scales and cameras that recognise and weigh loose produce. Vision-assisted self-checkout is becoming standard among large grocers both to speed lanes and to cut shrink, which shapes how store payment and loss-prevention systems are designed.",
+   "tags": [
+    "self-checkout",
+    "computer vision",
+    "grocery",
+    "shrink"
+   ]
+  },
+  {
+   "id": "federalnewsnetwork-state-department-breach-global-payments-system",
+   "title": "State Department probes breach of global payments system",
+   "url": "https://federalnewsnetwork.com/cybersecurity/2026/12/state-department-probes-breach-of-global-payments-system",
+   "source": "Federal News Network",
+   "kind": "news",
+   "topic": "fraud",
+   "published": "2026-12-08",
+   "added": "2026-12-10",
+   "summary": "The US State Department confirmed a breach of the file-transfer system it uses to pay foreign vendors serving overseas staff, patched the flaw and moved payments to a workaround while it investigates. It is another example of attackers going after the plumbing that moves payment files rather than end users, a reminder to harden payment-file transfer, access controls and fallback procedures.",
+   "tags": [
+    "breach",
+    "payment infrastructure",
+    "government",
+    "resilience"
+   ]
+  },
+  {
+   "id": "aci-cyber-week-decline-rate-fell-30-percent",
+   "title": "Banks Said Yes More Often to Online Shoppers This Cyber Week as the Issuer and Acquirer Decline Rate Fell Nearly 30%",
+   "url": "https://finviz.com/news/430196/banks-said-yes-more-often-to-online-shoppers-this-cyber-week-as-the-issuer-and-acquirer-decline-rate-fell-nearly-30-on-aci-worldwides-payments-orchestration-platform",
+   "source": "ACI Worldwide (Business Wire)",
+   "kind": "report",
+   "topic": "engineering",
+   "published": "2026-12-04",
+   "added": "2026-12-10",
+   "summary": "Orchestration-platform data showed issuer and acquirer declines over the Thanksgiving-to-Cyber-Monday window dropped by nearly a third year over year, lifting approval rates about 4.5 points, while more failed attempts now stalled at authentication or shopper abandonment. For payment engineers, the bottleneck appears to be shifting from the authorization message to the authentication and checkout steps around it.",
+   "tags": [
+    "authorization rates",
+    "declines",
+    "orchestration",
+    "authentication"
+   ]
+  },
   {
    "id": "fintechglobal-sumsub-verification-of-payee-sepa",
    "title": "Sumsub targets SEPA payment fraud with Verification of Payee",
