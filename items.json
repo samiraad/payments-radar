@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "items": [
+  {
+   "id": "socradar-operation-kleptoparasite-card-checker",
+   "title": "Operation Kleptoparasite: 1.35M Cards Stolen From a Checker",
+   "url": "https://socradar.io/blog/operation-kleptoparasite-card-checker-breach/",
+   "source": "SOCRadar",
+   "kind": "research",
+   "topic": "fraud",
+   "published": "2026-12-10",
+   "added": "2026-12-11",
+   "summary": "Threat researchers describe an attacker who exploited an unpatched web framework flaw to break into an underground card-validation service and walk off with roughly 1.35 million submitted cards, over 400,000 of them still live, plus purged records recovered from backups. Because the haul comes pre-sorted by validation result, issuers and merchants should expect focused card-not-present attempts on these ranges and treat reissuance, step-up authentication and velocity controls as near-term work.",
+   "tags": [
+    "card testing",
+    "data breach",
+    "card-not-present",
+    "threat intel"
+   ]
+  },
+  {
+   "id": "thepaypers-saviynt-identity-provider-ai-agents",
+   "title": "Saviynt launches identity provider for AI agents",
+   "url": "https://thepaypers.com/fraud-and-fincrime/news/saviynt-launches-identity-provider-for-ai-agents",
+   "source": "The Paypers",
+   "kind": "news",
+   "topic": "fraud",
+   "published": "2026-12-10",
+   "added": "2026-12-11",
+   "summary": "An identity security vendor released a generally available identity provider for AI agents that issues verifiable agent identities, links each action back to the authorizing human or system, and checks actions at runtime against delegated scope and policy. Tying agent activity to a provable chain of delegation is exactly the signal risk teams will need to tell legitimate agent-initiated purchases from account takeover dressed up as automation.",
+   "tags": [
+    "agent identity",
+    "agentic commerce",
+    "authorization"
+   ]
+  },
+  {
+   "id": "thepaypers-mollie-chopper-ai-card-fraud-model",
+   "title": "Mollie unveils Chopper in collaboration with NVIDIA",
+   "url": "https://thepaypers.com/fraud-and-fincrime/news/mollie-and-nvidia-unveil-chopper-an-ai-model-for-card-fraud",
+   "source": "The Paypers",
+   "kind": "news",
+   "topic": "engineering",
+   "published": "2026-12-09",
+   "added": "2026-12-11",
+   "summary": "A European payment provider and NVIDIA built a compact transformer of about 6 million parameters that reads sequences of up to 512 consecutive payments at a merchant, reporting 27% more card fraud caught than tuned tabular models at the same false-positive rate. Shifting the unit of analysis from the single payment to the merchant's checkout stream is a practical design idea for catching distributed card-testing bursts, and the small size keeps retraining and real-time scoring affordable.",
+   "tags": [
+    "fraud ml",
+    "transformers",
+    "card testing",
+    "model architecture"
+   ]
+  },
+  {
+   "id": "interac-ai-assisted-data-security-incident",
+   "title": "Interac statement on data security incident: payment and verification services not affected",
+   "url": "https://www.interac.ca/en/content/news/interac-statement-on-data-security-incident-payment-and-verification-services-not-affected/",
+   "source": "Interac",
+   "kind": "news",
+   "topic": "fraud",
+   "published": "2026-12-05",
+   "added": "2026-12-11",
+   "summary": "Canada's debit and e-Transfer operator disclosed that an intruder using AI-assisted methods reached back-office reporting tools used by member institutions, exposing contact details and partial card numbers for several thousand people while core payment rails stayed untouched. It is another sign that AI-accelerated intrusions are probing the administrative edges of payment networks, so reporting and partner-facing tools deserve the same monitoring and access hardening as transaction systems.",
+   "tags": [
+    "data breach",
+    "ai attacks",
+    "payment networks"
+   ]
+  },
   {
    "id": "paymentsdive-merchants-back-illinois-card-law",
    "title": "Merchants back Illinois card law",
