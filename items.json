@@ -1,6 +1,91 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-14",
  "items": [
+  {
+   "id": "groupib-ai-agent-54-hours-financial-company",
+   "title": "Group-IB recovers logs of an AI agent that spent 54 hours inside a financial company, reaching 15.6 million records",
+   "url": "https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/",
+   "source": "Group-IB",
+   "kind": "report",
+   "topic": "fraud",
+   "published": "2026-12-10",
+   "added": "2026-12-14",
+   "summary": "The Heist on Autopilot report describes autonomous attack frameworks that reached dozens of financial firms this autumn, including banks and payment companies, mostly by automating the search for old weaknesses such as exposed servers, missing second factors and payment keys without spending limits. It is a strong case for joining cyber and fraud operations and for binding payment credentials to known infrastructure with hard loss caps, because machine-speed intruders exploit any key that can move money unchecked.",
+   "tags": [
+    "ai attacks",
+    "threat intel",
+    "payment keys",
+    "breach"
+   ]
+  },
+  {
+   "id": "thepaypers-paypal-pay-later-apple-pay-us",
+   "title": "PayPal brings Pay Later instalments to Apple Pay in the US",
+   "url": "https://thepaypers.com/payments/news/paypal-brings-pay-later-instalments-to-apple-pay-in-the-us",
+   "source": "The Paypers",
+   "kind": "news",
+   "topic": "retail",
+   "published": "2026-12-10",
+   "added": "2026-12-14",
+   "summary": "Eligible US shoppers can now apply for PayPal's pay-in-four or monthly installment plans inside Apple Wallet and at Apple Pay checkout, receiving a single-use virtual card usable online, in apps and in stores. Because the financing rides on a wallet card rather than a separate button, merchants and acquirers will see more installment purchases arrive as ordinary tokenized wallet transactions, which affects how BNPL usage, risk and returns are tracked.",
+   "tags": [
+    "bnpl",
+    "wallets",
+    "apple pay",
+    "checkout"
+   ]
+  },
+  {
+   "id": "human-attack-trends-black-friday-cyber-monday-2026",
+   "title": "Attack Trends and Lessons from Black Friday and Cyber Monday 2026",
+   "url": "https://www.humansecurity.com/learn/blog/threat-trends-black-friday-cyber-monday-2026/",
+   "source": "HUMAN Security",
+   "kind": "blog",
+   "topic": "fraud",
+   "published": "2026-12-08",
+   "added": "2026-12-14",
+   "summary": "Bot-defense telemetry from the 2026 peak season shows account takeover attempts climbing to roughly nine percent of login traffic in November, with attack volume nearly tripling and peaking in the run-up to the big shopping days rather than on them, while checkout attacks also rose sharply. For teams running login, checkout and risk systems, it argues that hardening and monitoring have to start weeks before peak events, since attackers stage credentials and cards well in advance.",
+   "tags": [
+    "account takeover",
+    "bots",
+    "holiday",
+    "checkout"
+   ]
+  },
+  {
+   "id": "mfj-intersolve-breach-halts-dutch-gift-cards",
+   "title": "Third-Party Data Breach at Intersolve Halts Gift Cards at Dutch Retailers",
+   "url": "https://www.merchantfraudjournal.com/third-party-data-breach-at-intersolve-halts-gift-cards-at-dutch-retailers/",
+   "source": "Merchant Fraud Journal",
+   "kind": "news",
+   "topic": "retail",
+   "published": "2026-12-08",
+   "added": "2026-12-14",
+   "summary": "A cyberattack forced a processor that handles most Dutch gift card transactions offline in early December, leaving major grocery and retail brands unable to sell or redeem cards during peak season while the company investigated stolen data. The episode shows how concentrated third-party dependencies in stored-value programs can take out a revenue channel at once, and why retailers need fallback plans and vendor incident playbooks for gift card and loyalty processors.",
+   "tags": [
+    "gift cards",
+    "third-party risk",
+    "outage",
+    "breach"
+   ]
+  },
+  {
+   "id": "stripe-securing-commerce-post-quantum-cryptography",
+   "title": "Securing internet commerce with post-quantum cryptography (PQC)",
+   "url": "https://stripe.com/blog/pqc",
+   "source": "Stripe",
+   "kind": "blog",
+   "topic": "engineering",
+   "published": "2026-12-03",
+   "added": "2026-12-14",
+   "summary": "A large payment processor explains why it is speeding up support for post-quantum key exchange across its dashboard and API, aiming to cover compatible clients by year end while protecting reliability. Payment engineers should treat this as a signal to inventory TLS clients, libraries and HSM dependencies now, and to make cryptographic choices swappable rather than hard-coded.",
+   "tags": [
+    "post-quantum",
+    "tls",
+    "cryptography",
+    "security"
+   ]
+  },
   {
    "id": "socradar-operation-kleptoparasite-card-checker",
    "title": "Operation Kleptoparasite: 1.35M Cards Stolen From a Checker",
