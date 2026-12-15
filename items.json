@@ -1,6 +1,125 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "items": [
+  {
+   "id": "sedaily-fss-fake-payment-screens-smishing",
+   "title": "FSS Warns of Fake Payment Screens in Parcel, Traffic Fine Smishing",
+   "url": "https://en.sedaily.com/society/2026/12/14/fss-warns-of-fake-payment-screens-in-parcel-traffic-fine",
+   "source": "Seoul Economic Daily",
+   "kind": "news",
+   "topic": "fraud",
+   "published": "2026-12-14",
+   "added": "2026-12-15",
+   "summary": "South Korea's financial regulator says smishing crews now skip malware and instead send victims to fake parcel or fine-payment pages, relay the entered card data to real checkouts for resellable goods like air tickets, and disguise large foreign-currency charges as small local amounts. Because victims authenticate these payments themselves, the pattern shows why authorization flows need clear currency and merchant display and why risk models should watch for sudden cross-currency, high-resale purchases.",
+   "tags": [
+    "smishing",
+    "card-not-present",
+    "authentication",
+    "cross-border"
+   ]
+  },
+  {
+   "id": "paymentsdive-visa-fiserv-react-to-cyberthreats",
+   "title": "Visa, Fiserv react to cyberthreats",
+   "url": "https://www.paymentsdive.com/news/visa-fiserv-react-to-cyberthreats/877233/",
+   "source": "Payments Dive",
+   "kind": "news",
+   "topic": "engineering",
+   "published": "2026-12-14",
+   "added": "2026-12-15",
+   "summary": "A major network and a major processor outline how they are hardening against AI-driven attacks and future quantum risk, including multi-year migrations of asymmetric cryptography to quantum-resistant schemes, TLS 1.3 adoption, retirement of legacy platforms and data centers, and post-quantum updates for point-of-sale software. For payment engineers, it signals that crypto agility and legacy decommissioning are moving from roadmap items to expectations partners will ask about.",
+   "tags": [
+    "post-quantum",
+    "cryptography",
+    "security",
+    "legacy modernization"
+   ]
+  },
+  {
+   "id": "forbes-council-next-evolution-payments-control",
+   "title": "The Next Evolution In Payments Isn't Speed—It's Control",
+   "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/14/the-next-evolution-in-payments-isnt-speed-its-control/",
+   "source": "Forbes Technology Council",
+   "kind": "article",
+   "topic": "engineering",
+   "published": "2026-12-14",
+   "added": "2026-12-15",
+   "summary": "The piece argues that as wallets start carrying delegated spending authority for AI agents, authenticating a payment is no longer enough, and proposes a determine, control and verify framework that checks intent in real time, keeps execution inside granted limits and preserves traceability after settlement. It offers a useful mental model for teams designing agentic payment flows, where the hard problem is recording who authorized what and enforcing those mandates at authorization time.",
+   "tags": [
+    "agentic payments",
+    "delegated authority",
+    "authorization",
+    "controls"
+   ]
+  },
+  {
+   "id": "paymentsdive-will-payments-flow-on-youtube",
+   "title": "Will payments flow on YouTube?",
+   "url": "https://www.paymentsdive.com/news/will-payments-flow-on-youtube/877215/",
+   "source": "Payments Dive",
+   "kind": "news",
+   "topic": "retail",
+   "published": "2026-12-14",
+   "added": "2026-12-15",
+   "summary": "Google now lets viewers buy eligible single physical products directly from YouTube ads with Google Pay, built on its Universal Commerce Protocol developed with large retailers, while observers warn that in-ad checkout makes the platform look like it vouches for the seller. For commerce and risk teams, checkout moving into media surfaces raises new questions about order data, dispute handling and seller trust when the purchase never touches the merchant's own site.",
+   "tags": [
+    "embedded checkout",
+    "wallets",
+    "commerce protocols",
+    "disputes"
+   ]
+  },
+  {
+   "id": "mfj-google-scams-advisory-ghost-tapping",
+   "title": "Google Scams Advisory Flags Ghost Tapping, Spoofed Business Texts and AI Deepfakes",
+   "url": "https://www.merchantfraudjournal.com/google-scams-advisory-flags-ghost-tapping-spoofed-business-texts-and-ai-deepfakes/",
+   "source": "Merchant Fraud Journal",
+   "kind": "news",
+   "topic": "fraud",
+   "published": "2026-12-11",
+   "added": "2026-12-15",
+   "summary": "Google's latest scams advisory highlights ghost tapping, where criminals phish card details and one-time codes, provision the stolen card into a wallet on their own device and relay taps to accomplices in stores, alongside business impersonation in messaging apps and deepfake video calls. It is a reminder that wallet provisioning has become a key fraud choke point, so issuers and merchants should treat token provisioning signals and card-present wallet transactions with more scrutiny than their reputation for safety suggests.",
+   "tags": [
+    "wallet provisioning",
+    "nfc relay",
+    "scams",
+    "otp phishing"
+   ]
+  },
+  {
+   "id": "lawcommentary-amex-180m-anti-steering-settlement",
+   "title": "American Express Agrees to $180 Million Deal Over Credit Card Fees",
+   "url": "https://www.lawcommentary.com/articles/american-express-180-million-credit-card-fee-settlement",
+   "source": "Law Commentary",
+   "kind": "news",
+   "topic": "retail",
+   "published": "2026-12-11",
+   "added": "2026-12-15",
+   "summary": "American Express agreed to a proposed 180 million dollar settlement of two merchant class actions over its anti-steering and non-discrimination rules, which, if approved, would give merchants in its third-party acquiring program more room to surcharge, steer customers to cheaper payment methods and run short-term payment promotions. Combined with the pending network fee settlement and state interchange fights, it points to checkout logic that must support more surcharging and tender-steering rules by card brand.",
+   "tags": [
+    "anti-steering",
+    "surcharging",
+    "litigation",
+    "card acceptance"
+   ]
+  },
+  {
+   "id": "visa-chooses-france-eu-data-centre",
+   "title": "Visa chooses France for EU data centre",
+   "url": "https://corporate.visa.com/en/sites/visa-perspectives/company-news/visa-chooses-france-for-eu-data-centre.html",
+   "source": "Visa",
+   "kind": "news",
+   "topic": "engineering",
+   "published": "2026-12-10",
+   "added": "2026-12-15",
+   "summary": "Visa will open a data centre in the Greater Paris area, expected to run from summer 2028, so that European payments can be processed inside the EU alongside its existing UK facility, as part of a broader regional investment that also includes a cyber fusion centre. Following its designation as a systemically important payment system in the euro area, the move shows how regulatory pressure for local processing and resilience is reshaping where network capacity lives and how failover is designed.",
+   "tags": [
+    "resilience",
+    "data residency",
+    "infrastructure",
+    "europe"
+   ]
+  },
   {
    "id": "groupib-ai-agent-54-hours-financial-company",
    "title": "Group-IB recovers logs of an AI agent that spent 54 hours inside a financial company, reaching 15.6 million records",
