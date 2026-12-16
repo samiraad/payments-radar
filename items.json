@@ -1,6 +1,141 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "items": [
+  {
+   "id": "sofiaglobe-eu-parliament-approves-psr-psd3",
+   "title": "European Parliament approves new EU payment rules for better protection against fraud, hidden fees",
+   "url": "https://sofiaglobe.com/2026/12/15/european-parliament-approves-new-eu-payment-rules-for-better-protection-against-fraud-hidden-fees/",
+   "source": "The Sofia Globe",
+   "kind": "news",
+   "topic": "fraud",
+   "published": "2026-12-15",
+   "added": "2026-12-16",
+   "summary": "The European Parliament gave final approval to the Payment Services Regulation and PSD3, which make providers liable for losses when their fraud controls fall short, require full refunds in qualifying impersonation scams, and let providers recover costs from online platforms that ignore reported fraudulent content. The package now moves toward publication and a phased application period, so payment and fraud teams serving European customers can start planning liability models, spending limits and blocking tools against firm legal text.",
+   "tags": [
+    "psd3",
+    "psr",
+    "regulation",
+    "impersonation scams"
+   ]
+  },
+  {
+   "id": "paymentsdive-why-a2a-rails-will-work",
+   "title": "Why A2A rails will work",
+   "url": "https://www.paymentsdive.com/news/why-a2a-rails-will-work/877369/",
+   "source": "Payments Dive",
+   "kind": "article",
+   "topic": "engineering",
+   "published": "2026-12-15",
+   "added": "2026-12-16",
+   "summary": "A payments product executive argues that merchants care about the outcome of a transaction, meaning cost, speed and certainty, rather than which rail carries it, and that account-to-account payments fit into platforms that pick the best rail per transaction among cards, ACH, RTP, FedNow and push-to-card. For architects this points toward a routing layer that abstracts rails behind one payment intent, with shared fraud, reconciliation and retry logic across all of them.",
+   "tags": [
+    "a2a",
+    "routing",
+    "real-time payments",
+    "orchestration"
+   ]
+  },
+  {
+   "id": "digitaltransactions-visa-tap-to-phone-1-billion",
+   "title": "Visa's Tap to Phone Surpasses 1 Billion Transactions",
+   "url": "https://www.digitaltransactions.net/visas-tap-to-phone-surpasses-1-billion-transactions/",
+   "source": "Digital Transactions",
+   "kind": "news",
+   "topic": "retail",
+   "published": "2026-12-15",
+   "added": "2026-12-16",
+   "summary": "Visa says its Tap to Phone software acceptance passed one billion transactions in fiscal 2026 across roughly 300 merchant categories and more than 25 million ordinary smartphones, with North America leading on volume and nearly a third of users being new to Visa acceptance. Phone-based acceptance is becoming a mainstream point-of-sale channel, which matters for in-aisle and pop-up checkout design and for how device attestation and contactless fraud controls are handled outside dedicated terminals.",
+   "tags": [
+    "tap to phone",
+    "contactless",
+    "softpos",
+    "visa"
+   ]
+  },
+  {
+   "id": "ftc-klarna-16m-buyer-protection-order",
+   "title": "FTC Secures $16 Million Order Against Buy Now, Pay Later Fintech Klarna for Falsely Promising Buyer Protection",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-secures-16-million-order-against-buy-now-pay-later-fintech-klarna-falsely-promising-buyer",
+   "source": "Federal Trade Commission",
+   "kind": "news",
+   "topic": "retail",
+   "published": "2026-12-15",
+   "added": "2026-12-16",
+   "summary": "The FTC reached a $16 million settlement with Klarna over claims that buyer protection covered every purchase when many categories were excluded and the exclusions were hard to find, and the order bars misleading claims about refunds, returns and dispute rights. Checkout and dispute teams at any payment provider should treat refund and protection promises as enforceable product behavior that their dispute handling must actually deliver.",
+   "tags": [
+    "bnpl",
+    "disputes",
+    "ftc",
+    "buyer protection"
+   ]
+  },
+  {
+   "id": "ffnews-alloy-ato-overtakes-synthetic-fraud",
+   "title": "Alloy Report: Account Takeover Overtakes Synthetic Fraud as AI Reshapes Financial Risk",
+   "url": "https://ffnews.com/news/account-takeover-and-payment-scams-now-lead-financial-fraud-even-as-ai-has-becom-6a9103ab",
+   "source": "FF News",
+   "kind": "news",
+   "topic": "fraud",
+   "published": "2026-12-14",
+   "added": "2026-12-16",
+   "summary": "A survey of more than 500 US fraud decision-makers finds account takeover has become the leading fraud type, synthetic identity fraud has dropped to fifth, and roughly three in five fraud attempts now involve a genuine account holder who is either complicit or being manipulated by a scammer. For teams running risk systems, this pushes investment away from onboarding checks and toward continuous monitoring of sessions, devices and payment behavior across the whole life of an account.",
+   "tags": [
+    "account takeover",
+    "scams",
+    "survey"
+   ]
+  },
+  {
+   "id": "pymnts-nacha-first-party-fraud-ach",
+   "title": "Nacha Looks to Stamp Out First-Party Fraud on ACH Network",
+   "url": "https://www.pymnts.com/cybersecurity/fraud-prevention/2026/nacha-looks-to-stamp-out-first-party-fraud-on-ach-network/",
+   "source": "PYMNTS",
+   "kind": "news",
+   "topic": "fraud",
+   "published": "2026-12-14",
+   "added": "2026-12-16",
+   "summary": "Nacha has been collecting industry feedback on how big a problem first-party fraud is on the ACH network, where consumers approve a debit and later dispute it as unauthorized, and bank groups responded by asking for shared responsibilities, more information sharing and carefully scoped extra transaction data. Anyone building pay-by-bank or ACH debit flows should expect rule changes that could add data fields and change how unauthorized-return claims are evidenced and decided.",
+   "tags": [
+    "ach",
+    "first-party fraud",
+    "pay by bank",
+    "nacha"
+   ]
+  },
+  {
+   "id": "tecnoblog-nubank-ai-agents-account-pix",
+   "title": "Nubank libera ChatGPT, Claude e outros agentes de IA direto na conta",
+   "url": "https://tecnoblog.net/noticias/nubank-libera-chatgpt-claude-e-outros-agentes-de-ia-direto-na-conta",
+   "source": "Tecnoblog",
+   "kind": "news",
+   "topic": "engineering",
+   "published": "2026-12-14",
+   "added": "2026-12-16",
+   "summary": "Nubank began a gradual rollout that lets customers connect outside AI agents to their accounts over MCP, choosing whether an agent can read balances and statements, prepare Pix payments at compatible merchants, or both, with per-agent limits, revocation, and password approval of every payment in the bank app. It is a concrete production design for delegated agent access, showing scoped permissions, a narrow set of allowed payment actions and human confirmation as the controls a large bank chose to ship.",
+   "tags": [
+    "agentic commerce",
+    "mcp",
+    "pix",
+    "delegated access"
+   ]
+  },
+  {
+   "id": "arxiv-foundation-modeling-payment-intelligence",
+   "title": "Foundation Modeling for Payment Intelligence",
+   "url": "https://arxiv.org/abs/2612.06555",
+   "source": "arXiv",
+   "kind": "research",
+   "topic": "engineering",
+   "published": "2026-12-07",
+   "added": "2026-12-16",
+   "summary": "This survey reviews large pretrained models for payment and banking tasks such as fraud detection, user modeling and transaction representation, organizing the work by data type across text, graphs, tables and event sequences and closing with open problems around unification, robustness and trust. It is a useful map for teams deciding whether to replace task-specific fraud and risk models with shared transaction embeddings or a single pretrained backbone.",
+   "tags": [
+    "foundation models",
+    "fraud ml",
+    "survey",
+    "transaction embeddings"
+   ]
+  },
   {
    "id": "sedaily-fss-fake-payment-screens-smishing",
    "title": "FSS Warns of Fake Payment Screens in Parcel, Traffic Fine Smishing",
