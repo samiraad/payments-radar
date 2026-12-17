@@ -1,6 +1,107 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "items": [
+  {
+   "id": "fiserv-amex-expand-global-strategic-partnership",
+   "title": "American Express and Fiserv Expand Global Strategic Partnership to Bring Increased Value and Payments Capabilities to Businesses",
+   "url": "https://investors.fiserv.com/news-releases/news-release-details/american-express-and-fiserv-expand-global-strategic-partnership",
+   "source": "Fiserv",
+   "kind": "news",
+   "topic": "retail",
+   "published": "2026-12-16",
+   "added": "2026-12-17",
+   "summary": "The two companies plan a Clover-branded small-business credit card on the American Express network for 2027, possible card-on-file tokenization inside Fiserv merchant platforms, and debit support that includes a new single-message network from American Express. For acceptance and POS teams, it points to more network-specific tokenization and debit routing options showing up in mainstream merchant stacks.",
+   "tags": [
+    "acceptance",
+    "pos",
+    "tokenization",
+    "debit"
+   ]
+  },
+  {
+   "id": "paymentsdive-how-shoppers-pay-for-holidays",
+   "title": "How shoppers pay for the holidays",
+   "url": "https://www.paymentsdive.com/news/how-shoppers-pay-for-the-holidays/886021/",
+   "source": "Payments Dive",
+   "kind": "news",
+   "topic": "retail",
+   "published": "2026-12-16",
+   "added": "2026-12-17",
+   "summary": "Bank of America data shows November card spending up about 5% year over year with flat credit card participation, while buy now, pay later use kept climbing across every income band. Checkout and risk teams should expect installment options to carry a growing share of holiday volume and plan approval, refund and dispute handling to match.",
+   "tags": [
+    "bnpl",
+    "holiday",
+    "checkout",
+    "spending"
+   ]
+  },
+  {
+   "id": "stripe-radar-ai-token-abuse",
+   "title": "Expanding Stripe Radar to protect AI companies from token abuse",
+   "url": "https://stripe.com/blog/expanding-stripe-radar-to-protect-ai-companies-from-token-abuse",
+   "source": "Stripe",
+   "kind": "blog",
+   "topic": "fraud",
+   "published": "2026-12-14",
+   "added": "2026-12-17",
+   "summary": "Stripe is extending Radar from per-payment scoring to customer-level risk, linking devices, emails and payment methods, and adding self-serve sign-up and login evaluations, account-farming detection, free-trial abuse checks and bot blocking across checkout. It shows fraud controls moving earlier in the lifecycle and up to the account level, a pattern any team fighting multi-account and trial abuse can borrow.",
+   "tags": [
+    "account abuse",
+    "bots",
+    "free trials",
+    "risk scoring"
+   ]
+  },
+  {
+   "id": "quavo-q3-2026-fraud-dispute-benchmark",
+   "title": "Fraud Disputes Are Costing Banks and Credit Unions More in Q3 Even as Dispute Volume Stays Flat",
+   "url": "https://www.globenewswire.com/news-release/2026/12/10/3418917/0/en/fraud-disputes-are-costing-banks-and-credit-unions-more-in-q3-even-as-dispute-volume-stays-flat.html",
+   "source": "Quavo",
+   "kind": "report",
+   "topic": "fraud",
+   "published": "2026-12-10",
+   "added": "2026-12-17",
+   "summary": "Quavo's Q3 2026 benchmark finds institutions writing off about a fifth of disputed fraud dollars and winning slightly fewer chargebacks, even as provisional credit arrives faster and over 80% of dispute work is automated. For teams running dispute operations, it is a reminder that speed and automation do not by themselves protect recovery rates, especially ahead of the post-holiday dispute wave.",
+   "tags": [
+    "disputes",
+    "chargebacks",
+    "benchmarks"
+   ]
+  },
+  {
+   "id": "thenewstack-go-retry-storm-payment-outage",
+   "title": "A few lines of Go made a payment outage worse. The clue was in the timing.",
+   "url": "https://thenewstack.io/ai-go-payment-outage/",
+   "source": "The New Stack",
+   "kind": "article",
+   "topic": "engineering",
+   "published": "2026-12-10",
+   "added": "2026-12-17",
+   "summary": "A practitioner postmortem describes how a fixed-interval retry loop for reacquiring shard leases made every worker retry in lockstep during a payments outage, overwhelming the coordination layer. Its fixes, including jittered exponential backoff, retry budgets, fencing at the write boundary and idempotent ledger updates, are a practical checklist for anyone hardening payment event pipelines.",
+   "tags": [
+    "resilience",
+    "retries",
+    "idempotency",
+    "postmortem"
+   ]
+  },
+  {
+   "id": "consilium-digital-euro-agreement",
+   "title": "Single currency package: Council and Parliament secure agreement on digital euro and cash safeguards",
+   "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+   "source": "Council of the EU",
+   "kind": "news",
+   "topic": "retail",
+   "published": "2026-12-10",
+   "added": "2026-12-17",
+   "summary": "EU negotiators reached a provisional deal on the digital euro, covering online and offline use, ECB-set holding limits, free basic services for consumers, capped merchant fees and an 18-month window for businesses to accept it in stores, alongside rules protecting cash acceptance. Merchants and acquirers in the euro area now have a clearer picture of the acceptance, terminal and pricing work ahead, with a pilot expected in 2027.",
+   "tags": [
+    "digital euro",
+    "merchant acceptance",
+    "regulation",
+    "europe"
+   ]
+  },
   {
    "id": "sofiaglobe-eu-parliament-approves-psr-psd3",
    "title": "European Parliament approves new EU payment rules for better protection against fraud, hidden fees",
