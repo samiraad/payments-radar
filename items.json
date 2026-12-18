@@ -1,6 +1,138 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "items": [
+  {
+   "id": "flare-lola-ai-agent-storm-3358-bank-intrusions",
+   "title": "Meet LOLA: The AI Agent That Ran Storm-3358's ARTEX-Driven Bank Intrusions",
+   "url": "https://flare.io/learn/resources/blog/lola-ai-agent-storm-3358-artex-driven-bank-intrusions",
+   "source": "Flare",
+   "kind": "research",
+   "topic": "fraud",
+   "published": "2026-12-17",
+   "added": "2026-12-18",
+   "summary": "Flare reconstructed dozens of sessions in which an AI agent operated by a financially motivated crew moved through lender and payout systems, swapping beneficiary accounts so that routine scheduled disbursements sent money to attacker-controlled destinations; claimed totals are unverified and some intrusions were halted by transfer freezes and manual approvals. It is a concrete case for treating payee changes as high-risk events, enforcing out-of-band verification of new destinations, and rehearsing outbound-payment freezes as part of incident response.",
+   "tags": [
+    "ai-agents",
+    "payout-fraud",
+    "beneficiary-change",
+    "incident-response"
+   ]
+  },
+  {
+   "id": "paymentsdive-meta-slammed-over-scam-ads",
+   "title": "Meta slammed over scam ads",
+   "url": "https://www.paymentsdive.com/news/meta-slammed-over-scam-ads/886176/",
+   "source": "Payments Dive",
+   "kind": "news",
+   "topic": "fraud",
+   "published": "2026-12-17",
+   "added": "2026-12-18",
+   "summary": "A Senate aging committee hearing put heavy blame on social media advertising as the starting point for scams that push older people into sending payments, while bipartisan bills would set up a national anti-scam strategy and a federal reporting portal. Pressure to share scam liability with platforms could reshape authorized-push-payment controls, cross-industry signal sharing and how payment providers document scam origins.",
+   "tags": [
+    "scams",
+    "social-media",
+    "app-fraud",
+    "regulation"
+   ]
+  },
+  {
+   "id": "digitaltransactions-fednow-42-percent-instant-only",
+   "title": "FedNow Says 42% of Participants Only Use It for Instant Payments",
+   "url": "https://www.digitaltransactions.net/fednow-says-42-of-participants-only-use-it-for-instant-payments/",
+   "source": "Digital Transactions",
+   "kind": "news",
+   "topic": "engineering",
+   "published": "2026-12-17",
+   "added": "2026-12-18",
+   "summary": "New FedNow figures show quarterly volume more than doubling year over year with an average processing time near two seconds, a cross-border option and pricing discount arriving in early January, and a payee-name verification API in development. Builders of real-time payment flows should plan for higher instant-rail volumes, confirmation-of-payee checks and the fraud exposure that irrevocable settlement brings.",
+   "tags": [
+    "fednow",
+    "real-time-payments",
+    "payee-verification"
+   ]
+  },
+  {
+   "id": "techafricanews-wio-mastercard-agentic-commerce-uae",
+   "title": "Wio Bank and Mastercard to Introduce Agentic Commerce Capabilities in UAE",
+   "url": "https://techafricanews.com/2026/12/17/wio-bank-mastercard-introduce-agentic-commerce-uae",
+   "source": "TechAfrica News",
+   "kind": "news",
+   "topic": "engineering",
+   "published": "2026-12-17",
+   "added": "2026-12-18",
+   "summary": "A UAE digital bank is working with Mastercard on an issuer-side agentic commerce toolkit combining agentic tokens, single-use tokenized virtual cards with spending limits, biometric authentication and richer authorization details, targeting rollout in early 2027. It shows the issuer controls that are emerging for agent-initiated purchases and the data merchants and acquirers may need to pass through to have those transactions approved.",
+   "tags": [
+    "agentic-commerce",
+    "tokenization",
+    "issuer-controls"
+   ]
+  },
+  {
+   "id": "localnewsmatters-san-francisco-self-checkout-staffing-rules",
+   "title": "Using self-checkout in San Francisco? New rules require staff to be on hand",
+   "url": "https://localnewsmatters.org/2026/12/17/san-francisco-self-checkout-regulations",
+   "source": "Local News Matters",
+   "kind": "news",
+   "topic": "retail",
+   "published": "2026-12-17",
+   "added": "2026-12-18",
+   "summary": "San Francisco gave final approval to an ordinance that requires large grocery stores and drugstores to keep at least one employee for every three self-checkout kiosks in operation. Local staffing mandates like this change the economics of unattended lanes and could push retailers toward assisted checkout designs, scan-and-go or other loss-prevention approaches.",
+   "tags": [
+    "self-checkout",
+    "grocery",
+    "regulation"
+   ]
+  },
+  {
+   "id": "businessmirror-gcash-no-signal-pay-offline-nfc",
+   "title": "GCash launches 'No Signal Pay' for seamless payments even without active internet, data connection",
+   "url": "https://businessmirror.com.ph/2026/12/17/gcash-launches-no-signal-pay-for-seamless-payments-even-without-active-internet-data-connection",
+   "source": "BusinessMirror",
+   "kind": "news",
+   "topic": "retail",
+   "published": "2026-12-17",
+   "added": "2026-12-18",
+   "summary": "A large Philippine wallet now lets users make NFC tap payments at participating merchants even when the phone has no mobile data or only a weak signal. Offline-capable wallet payments raise familiar engineering questions about deferred authorization, offline spending limits, double-spend risk and reconciliation once the device reconnects.",
+   "tags": [
+    "contactless",
+    "offline-payments",
+    "wallets",
+    "nfc"
+   ]
+  },
+  {
+   "id": "csa-agents-at-the-bank-door-ai-account-access",
+   "title": "Agents at the Bank Door: Unauthorized AI Account Access as Systemic Risk",
+   "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-ai-agent-bank-access-systemic-risk-2026121/",
+   "source": "Cloud Security Alliance",
+   "kind": "research",
+   "topic": "engineering",
+   "published": "2026-12-12",
+   "added": "2026-12-18",
+   "summary": "This research note argues that third-party AI agents logging in with customer credentials create an authorization problem rather than an authentication one, since a valid session says nothing about which actions the customer actually approved. It sketches a design response of detecting agent sessions, defaulting them to read-only, demanding out-of-band confirmation for money movement and building a scoped, revocable delegated-authority channel.",
+   "tags": [
+    "agentic-commerce",
+    "authorization",
+    "delegated-access",
+    "ai-agents"
+   ]
+  },
+  {
+   "id": "pymnts-plaid-payment-protection-hidden-cost-fraud",
+   "title": "Payment Protection: The Hidden Operational Cost of Payment Fraud",
+   "url": "https://www.pymnts.com/report/playbook/payment-protection-the-hidden-operational-cost-of-payment-fraud/",
+   "source": "PYMNTS Intelligence",
+   "kind": "report",
+   "topic": "fraud",
+   "published": "",
+   "added": "2026-12-18",
+   "summary": "A December survey of senior executives finds that stronger real-time fraud controls catch more bad payments but also inflate manual review queues, with investigators spending about a third of their time on follow-up and few firms re-checking bank account data after details change. The gap points to review tooling, case automation and re-verification on account changes as places where fraud programs leak cost and risk.",
+   "tags": [
+    "manual-review",
+    "fraud-operations",
+    "account-verification"
+   ]
+  },
   {
    "id": "fiserv-amex-expand-global-strategic-partnership",
    "title": "American Express and Fiserv Expand Global Strategic Partnership to Bring Increased Value and Payments Capabilities to Businesses",
