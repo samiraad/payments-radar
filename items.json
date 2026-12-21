@@ -1,6 +1,91 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-21",
  "items": [
+  {
+   "id": "forethreat-csg-forte-payments-degraded-ai-assisted-attack",
+   "title": "CSG says it is working with the FBI as CSG Forte payment services remain degraded after an AI-assisted cyberattack",
+   "url": "https://forethreat.com/news/csg-forte-security-outage-dec-2026/",
+   "source": "ForeThreat",
+   "kind": "news",
+   "topic": "engineering",
+   "published": "2026-12-19",
+   "added": "2026-12-21",
+   "summary": "A security incident at a US payment processor serving utilities, local governments, cable providers and rent platforms left most of its card, ACH, settlement and bill-pay components degraded for days after the company pulled systems offline, with restoration coming back in stages and no word yet on entry point or data exposure. It is a live case study in processor concentration risk: merchants with no secondary acquirer or offline fallback were reduced to cash and checks, which is worth testing against in failover drills and vendor contracts.",
+   "tags": [
+    "outage",
+    "resilience",
+    "third-party risk",
+    "incident"
+   ]
+  },
+  {
+   "id": "treasury-fincen-319b-identity-suspicious-activity",
+   "title": "FinCEN Analysis Reveals $319 Billion Linked to Identity-Related Suspicious Activity",
+   "url": "https://home.treasury.gov/news/press-releases/sb0718",
+   "source": "U.S. Department of the Treasury (FinCEN)",
+   "kind": "report",
+   "topic": "fraud",
+   "published": "2026-12-18",
+   "added": "2026-12-21",
+   "summary": "A new FinCEN trend analysis of 2019 to 2025 Bank Secrecy Act filings ties roughly $319 billion in 2025 suspicious activity to the abuse of identity checks, with account takeover the fastest-growing fraud type at about 237,000 reports and over $25 billion last year, and cyber-linked activity and insider abuse of access also climbing sharply. For teams running authentication and fraud controls, it is regulator-grade evidence that risk has moved from onboarding to login and post-login activity, which argues for continuous session and behavioral signals rather than relying on checks at account opening.",
+   "tags": [
+    "account takeover",
+    "identity",
+    "fincen",
+    "authentication"
+   ]
+  },
+  {
+   "id": "reporturi-card-skimmers-hiding-on-jsdelivr",
+   "title": "Over a Million Loads: The Payment Card Skimmers Hiding on jsDelivr",
+   "url": "https://blog.report-uri.com/over-a-million-loads-the-payment-card-skimmers-hiding-on-jsdelivr",
+   "source": "Report URI",
+   "kind": "research",
+   "topic": "fraud",
+   "published": "2026-12-18",
+   "added": "2026-12-21",
+   "summary": "Researchers traced 11 malicious JavaScript loaders posing as popular libraries, hosted in GitHub repositories and served through a public CDN more than a million times in a month, that wake up on payment forms and pull skimming code over WebRTC so no ordinary network request reveals the theft. Anyone who owns a checkout page should treat it as a reminder to pin script versions, use Subresource Integrity, keep Content Security Policy tight and free of unsafe-eval, and watch for unexpected peer connections on payment pages.",
+   "tags": [
+    "magecart",
+    "skimming",
+    "supply chain",
+    "csp"
+   ]
+  },
+  {
+   "id": "formance-ledger-vs-database-agent-payments",
+   "title": "Ledger vs Database: Can Postgres Be Your AI Agent's Ledger?",
+   "url": "https://www.formance.com/blog/product/ledger-vs-database",
+   "source": "Formance",
+   "kind": "blog",
+   "topic": "engineering",
+   "published": "2026-12-18",
+   "added": "2026-12-21",
+   "summary": "This engineering post walks through how agent-driven payment traffic breaks a naive relational ledger, from automatic retries double-posting to parallel spends overdrawing a shared budget, and proposes five database-level invariants plus a reserve, capture and release flow and a set of acceptance tests. It comes from a ledger vendor, but the invariants it lists, such as binding idempotency keys to a hash of the request and keeping postings append-only, apply to any team letting automated clients move money.",
+   "tags": [
+    "ledger",
+    "idempotency",
+    "agentic payments",
+    "postgres"
+   ]
+  },
+  {
+   "id": "chron-heb-ends-heb-go-scan-and-go-pilot",
+   "title": "H-E-B ends scan-and-go pilot program, shutters another app",
+   "url": "https://chron.com/texas/article/heb-go-true-texas-bbq-app-22587891.php",
+   "source": "Houston Chronicle",
+   "kind": "news",
+   "topic": "retail",
+   "published": "2026-12-18",
+   "added": "2026-12-21",
+   "summary": "A large Texas grocer has shut down its in-store scan-and-go app pilot, which let shoppers scan items on their phones and pay at a kiosk, after testing it only in select stores. It follows other grocers that have dropped mobile self-scan over the past few years, a reminder for anyone building in-aisle checkout that adoption, loss prevention and kiosk handoff have to work together before the format scales.",
+   "tags": [
+    "scan and go",
+    "grocery",
+    "self-checkout",
+    "mobile checkout"
+   ]
+  },
   {
    "id": "flare-lola-ai-agent-storm-3358-bank-intrusions",
    "title": "Meet LOLA: The AI Agent That Ran Storm-3358's ARTEX-Driven Bank Intrusions",
