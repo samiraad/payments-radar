@@ -1,6 +1,123 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "items": [
+  {
+   "id": "digitaltransactions-fiserv-post-quantum-security-practice",
+   "title": "Processing Giant Fiserv Readies for the Post Quantum Age",
+   "url": "https://www.digitaltransactions.net/processing-giant-fiserv-readies-for-the-post-quantum-age/",
+   "source": "Digital Transactions",
+   "kind": "news",
+   "topic": "engineering",
+   "published": "2026-12-21",
+   "added": "2026-12-22",
+   "summary": "A large processor has launched a post-quantum security practice that pairs its own migration work, including quantum-resistant protection for stored data, with services to help client banks and their third-party connections prepare. Payment stacks are full of long-lived keys and partner links, so crypto-agility planning and inventories of where vulnerable algorithms live are becoming a practical engineering roadmap item.",
+   "tags": [
+    "post-quantum",
+    "cryptography",
+    "processors",
+    "security"
+   ]
+  },
+  {
+   "id": "pymnts-amazon-opens-product-discovery-instinct",
+   "title": "Amazon Opens Product Discovery to Instinct After Blocking Meta",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/amazon-opens-product-discovery-instinct-after-blocking-meta/",
+   "source": "PYMNTS",
+   "kind": "news",
+   "topic": "retail",
+   "published": "2026-12-21",
+   "added": "2026-12-22",
+   "summary": "The largest online marketplace now lets an outside personal AI assistant surface its product recommendations through an agent-to-agent protocol, while keeping the actual purchase on its own site and app. It signals a pattern big retailers may follow: share discovery with third-party agents selectively but hold on to checkout, payment credentials and the fraud decision.",
+   "tags": [
+    "agentic commerce",
+    "marketplaces",
+    "checkout",
+    "mcp"
+   ]
+  },
+  {
+   "id": "pymnts-credit-card-skimmer-attacks-ai-comeback",
+   "title": "Credit Card Skimmer Attacks Make AI-Powered Comeback",
+   "url": "https://www.pymnts.com/cybersecurity/2026/credit-card-skimmer-attacks-make-ai-powered-comeback/",
+   "source": "PYMNTS",
+   "kind": "news",
+   "topic": "fraud",
+   "published": "2026-12-20",
+   "added": "2026-12-22",
+   "summary": "Security researchers who reviewed card-theft incidents across more than a hundred large ecommerce sites found payment-page scripts altered through third-party vendors on several high-traffic retailers, and suggest AI may be making it cheap to hunt for weak links in the supply chain. Checkout pages that load scripts from many vendors widen the attack surface, which strengthens the case for script inventories, integrity monitoring and tighter content security policies on payment pages.",
+   "tags": [
+    "e-skimming",
+    "magecart",
+    "checkout security",
+    "supply chain"
+   ]
+  },
+  {
+   "id": "cryptobriefing-coinbase-cuts-ties-au10tix-breach",
+   "title": "Coinbase cuts ties with AU10TIX after vendor breach exposed customer data",
+   "url": "https://cryptobriefing.com/coinbase-cuts-ties-au10tix-data-breach/",
+   "source": "Crypto Briefing",
+   "kind": "news",
+   "topic": "fraud",
+   "published": "2026-12-19",
+   "added": "2026-12-22",
+   "summary": "An attacker abused legitimate verification links to reach identity-check records held by a third-party KYC vendor, and one large exchange has since dropped the vendor and moved its document checks to another provider after notifying affected users. Identity documents gathered during onboarding are prime fuel for synthetic identities and account takeover, so teams relying on outsourced verification need vendor breach playbooks, data-minimization terms and the ability to swap providers quickly.",
+   "tags": [
+    "identity verification",
+    "kyc",
+    "vendor risk",
+    "data breach"
+   ]
+  },
+  {
+   "id": "rte-aib-payment-fraud-cases-jump-33-percent",
+   "title": "Payment fraud cases jump by 33%, AIB report shows",
+   "url": "https://www.rte.ie/news/business/2026/1218/1603346-payment-fraud-cases-jump-by-33-aib-reports-shows/",
+   "source": "RTÉ",
+   "kind": "news",
+   "topic": "fraud",
+   "published": "2026-12-18",
+   "added": "2026-12-22",
+   "summary": "A major Irish bank reports that payment fraud cases rose by a third over the first eleven months of the year, with text-message lures behind roughly two in three reported cases. The figures show smishing-led social engineering remains the dominant entry point for authorized and unauthorized payment fraud, a pattern that shapes how issuers tune scam warnings, step-up checks and holiday-season monitoring.",
+   "tags": [
+    "smishing",
+    "scams",
+    "fraud trends",
+    "issuers"
+   ]
+  },
+  {
+   "id": "digitaltransactions-hold-ai-agents-accountable-rogue",
+   "title": "Efforts Emerge to Hold AI Agents Accountable When They Go Rogue",
+   "url": "https://www.digitaltransactions.net/efforts-emerge-to-hold-ai-agents-accountable-when-they-go-rogue/",
+   "source": "Digital Transactions",
+   "kind": "news",
+   "topic": "engineering",
+   "published": "2026-12-18",
+   "added": "2026-12-22",
+   "summary": "Two firms are pitching a patent-pending approach that wraps AI payment agents in a legal entity and adds know-your-agent checks so a misbehaving agent has an accountable party behind it. Whatever its fate, the idea reflects an open design problem in agentic commerce: payment flows need a verifiable record of who the agent acts for and what it was allowed to do before liability and disputes can be settled.",
+   "tags": [
+    "agentic commerce",
+    "know your agent",
+    "liability"
+   ]
+  },
+  {
+   "id": "digitaltransactions-adobe-cardlytics-ai-shopping-agents",
+   "title": "As AI Flushes Through Commerce, Adobe Preps Tools for Brands and Cardlytics Enables Card-Linked Offers to AI Activity",
+   "url": "https://www.digitaltransactions.net/as-ai-flushes-through-commerce-adobe-preps-tools-for-brands-and-cardlytics-enables-card-linked-offers-to-ai-activity/",
+   "source": "Digital Transactions",
+   "kind": "news",
+   "topic": "retail",
+   "published": "2026-12-16",
+   "added": "2026-12-22",
+   "summary": "New tools aim to show retailers how much traffic comes from AI shopping agents and where those agents get stuck on their sites, while a card-linked offers network now lets agents find and activate cash-back deals inside a chat. Agent traffic is moving from novelty to a measurable channel, so merchants will need to tell good agents from bots and make promotions and payments work for buyers who never see the storefront.",
+   "tags": [
+    "ai shopping agents",
+    "card-linked offers",
+    "retail"
+   ]
+  },
   {
    "id": "forethreat-csg-forte-payments-degraded-ai-assisted-attack",
    "title": "CSG says it is working with the FBI as CSG Forte payment services remain degraded after an AI-assisted cyberattack",
