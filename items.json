@@ -1,6 +1,139 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "items": [
+  {
+   "id": "mfj-checkerccv-card-checking-leak",
+   "title": "Exposed Card-Checking Service Leaks 7.7 Million Cards It Tested on Real Checkouts",
+   "url": "https://www.merchantfraudjournal.com/checkerccv-card-checking-leak/",
+   "source": "Merchant Fraud Journal",
+   "kind": "news",
+   "topic": "fraud",
+   "published": "2026-12-23",
+   "added": "2026-12-23",
+   "summary": "A criminal card-validation service left its backend open, revealing roughly 7.7 million stolen cards it had run through live merchant checkout flows, with about a quarter million flagged by the operators as working. It shows card testing as an industrialized service aimed at ordinary checkouts, reinforcing the case for attempt limits on card-add pages, generic decline messages and monitoring for bursts of tiny authorizations.",
+   "tags": [
+    "card testing",
+    "data leak",
+    "checkout abuse"
+   ]
+  },
+  {
+   "id": "mfj-quickfetch-skimmer-vendor-scripts",
+   "title": "QuickFetch Card Skimmer Hit DigiCert and Barnes & Noble Through Vendor Scripts",
+   "url": "https://www.merchantfraudjournal.com/quickfetch-skimmer-digicert-barnes-noble/",
+   "source": "Merchant Fraud Journal",
+   "kind": "news",
+   "topic": "fraud",
+   "published": "2026-12-23",
+   "added": "2026-12-23",
+   "summary": "Researchers traced a skimming group that tampered with scripts hosted by translation and privacy-tool vendors, activating only on target checkouts and sending encrypted card data out over WebRTC. Because non-payment third-party scripts became the entry point and the exfiltration channel evades request-based monitoring, checkout script inventories and client-side detection need to cover far more than the payment form.",
+   "tags": [
+    "e-skimming",
+    "supply chain",
+    "webrtc",
+    "client-side security"
+   ]
+  },
+  {
+   "id": "mfj-guitar-center-breach-legacy-server-api-key",
+   "title": "Guitar Center Breach Traced to a Legacy Server and an Old API Key",
+   "url": "https://www.merchantfraudjournal.com/guitar-center-breach-legacy-server-api-key/",
+   "source": "Merchant Fraud Journal",
+   "kind": "news",
+   "topic": "engineering",
+   "published": "2026-12-23",
+   "added": "2026-12-23",
+   "summary": "Attackers used a leftover API key and a server-side request forgery flaw in a forgotten proxy to pull an order database spanning about a decade, and the encryption key for the stored card numbers was taken along with the data. It is a concrete case for strict card-data retention, keeping keys separate from the data they protect, and treating legacy systems that can reach payment data as in scope.",
+   "tags": [
+    "data breach",
+    "key management",
+    "pci dss",
+    "legacy systems"
+   ]
+  },
+  {
+   "id": "medianama-upi-frauds-cross-1700-crore",
+   "title": "UPI frauds cross Rs 1,700 crore in eight months; government revises historical data without explanation",
+   "url": "https://www.medianama.com/2026/12/223-upi-frauds-rs-1701-crore-2026/",
+   "source": "MediaNama",
+   "kind": "news",
+   "topic": "fraud",
+   "published": "2026-12-22",
+   "added": "2026-12-23",
+   "summary": "Central bank figures tabled in India's parliament show reported fraud on the UPI instant payment system in April to November 2026 already exceeds the total for the whole previous fiscal year, with the average loss per case rising too. It is a large-scale data point on how push-payment fraud grows alongside real-time rails, relevant to anyone designing scam controls for instant payments elsewhere.",
+   "tags": [
+    "upi",
+    "instant payments",
+    "app fraud",
+    "india"
+   ]
+  },
+  {
+   "id": "mfj-woocommerce-payment-plugin-flaws",
+   "title": "WooCommerce Payment Plugin Flaws Let Unpaid Orders Show as Paid",
+   "url": "https://www.merchantfraudjournal.com/woocommerce-payment-plugin-flaws-unpaid-orders/",
+   "source": "Merchant Fraud Journal",
+   "kind": "news",
+   "topic": "engineering",
+   "published": "2026-12-22",
+   "added": "2026-12-23",
+   "summary": "Four ecommerce payment plugins were patched for bugs that let forged notifications, blank secrets or reused payment IDs mark orders as paid without real money arriving. The common thread is missing verification that a provider callback or payment actually belongs to the order being completed, a check every integration should enforce alongside reconciliation against processor records.",
+   "tags": [
+    "webhooks",
+    "payment integration",
+    "vulnerabilities",
+    "reconciliation"
+   ]
+  },
+  {
+   "id": "digitaltransactions-tech-buoys-holiday-spending",
+   "title": "Tech Buoys Holiday Spending as E-Commerce Outpaces In-Store Shopping",
+   "url": "https://www.digitaltransactions.net/tech-buoys-holiday-spending-as-e-commerce-outpaces-in-store-shopping/",
+   "source": "Digital Transactions",
+   "kind": "news",
+   "topic": "retail",
+   "published": "2026-12-22",
+   "added": "2026-12-23",
+   "summary": "Data from both major card networks shows U.S. holiday retail spending growing around five to six percent, with online growth several times faster than in-store, while physical stores still carry the large majority of dollars. The split matters for capacity and fraud planning, since card-not-present volume is climbing fastest even as in-store checkout remains the bulk of the load.",
+   "tags": [
+    "holiday spending",
+    "ecommerce",
+    "card networks"
+   ]
+  },
+  {
+   "id": "mfj-australia-delays-scams-prevention-framework",
+   "title": "Australia Delays Its Scams Prevention Framework to July 2027 as Cyberattacks Pile Up",
+   "url": "https://www.merchantfraudjournal.com/australia-scams-prevention-framework-delay/",
+   "source": "Merchant Fraud Journal",
+   "kind": "news",
+   "topic": "fraud",
+   "published": "2026-12-21",
+   "added": "2026-12-23",
+   "summary": "Australia pushed back the start of its scam-prevention obligations for banks, telcos and large digital platforms by three months, citing a wave of cyberattacks on major businesses. The framework is one of the first to spread scam-liability duties across sectors, so its requirements for pre-payment warnings, advertiser verification and transaction monitoring are a template other markets are watching.",
+   "tags": [
+    "scams",
+    "regulation",
+    "australia"
+   ]
+  },
+  {
+   "id": "thenewstack-code-review-ai-outages",
+   "title": "One engineer just rebuilt code review around his AI outages. Here's why it matters for reviewers.",
+   "url": "https://thenewstack.io/ai-code-review-rubric-2/",
+   "source": "The New Stack",
+   "kind": "article",
+   "topic": "engineering",
+   "published": "2026-12-19",
+   "added": "2026-12-23",
+   "summary": "An engineering lead describes a review rubric built from real production incidents, scoring changes on dimensions such as concurrency and idempotency and requiring reviewers to point at the exact lines that prove a check exists. Its payment-approval and webhook examples show how AI-written code can pass single-user tests yet break under concurrent approvals or retries, a risk that grows as more payment code is machine-generated.",
+   "tags": [
+    "code review",
+    "idempotency",
+    "ai-generated code",
+    "concurrency"
+   ]
+  },
   {
    "id": "digitaltransactions-fiserv-post-quantum-security-practice",
    "title": "Processing Giant Fiserv Readies for the Post Quantum Age",
