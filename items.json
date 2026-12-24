@@ -1,6 +1,87 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "items": [
+  {
+   "id": "businessstandard-upi-mdr-no-rollout-date",
+   "title": "UPI payments above ₹2,000: Govt gives no date for merchant fee rollout",
+   "url": "https://www.business-standard.com/finance/news/upi-payments-above-2-000-govt-gives-no-date-for-merchant-fee-rollout-126122400162_1.html",
+   "source": "Business Standard",
+   "kind": "news",
+   "topic": "retail",
+   "published": "2026-12-24",
+   "added": "2026-12-24",
+   "summary": "India's government told parliament that a planned merchant discount rate on larger UPI person-to-merchant payments, proposed at a capped percentage with small-merchant exemptions, is still on hold with no new start date. The case shows how pricing on a zero-fee real-time rail remains politically contested, which matters for anyone modeling acceptance costs or pay-by-bank economics against card interchange.",
+   "tags": [
+    "upi",
+    "mdr",
+    "acceptance costs"
+   ]
+  },
+  {
+   "id": "pymnts-senate-passes-traps-act-payment-scams",
+   "title": "Lawmakers Look to Lay TRAPS for Payment Scammers",
+   "url": "https://www.pymnts.com/cybersecurity/fraud-prevention/2026/lawmakers-look-to-lay-traps-for-payment-scammers/",
+   "source": "PYMNTS",
+   "kind": "news",
+   "topic": "fraud",
+   "published": "2026-12-23",
+   "added": "2026-12-24",
+   "summary": "The Senate unanimously passed a bipartisan bill that would set up a Treasury-led task force of regulators, law enforcement and banking representatives to review the payments landscape and recommend rule changes and best practices against scams, with the House still to act. A federal scam task force could shape future expectations for scam warnings, data sharing and liability, so teams running fraud controls on fast payment rails should watch what it recommends.",
+   "tags": [
+    "scams",
+    "legislation",
+    "app fraud"
+   ]
+  },
+  {
+   "id": "theweek-authenticated-not-authentic-session-fraud",
+   "title": "Authenticated, but not authentic? The fraud banks can't see",
+   "url": "https://theweek.in/news/biz-tech/2026/12/23/guest-opinion-financial-fraud-banking-security-india.html",
+   "source": "The Week",
+   "kind": "article",
+   "topic": "fraud",
+   "published": "2026-12-23",
+   "added": "2026-12-24",
+   "summary": "This guest opinion argues that in India, authorized push payment scams have overtaken account takeover, because victims who are coached or remotely controlled still pass PIN, OTP and device checks. The proposed fix, session-level signals like remote-access tools or active calls combined with graduated responses instead of hard blocks, applies to any team defending real-time payments against social engineering.",
+   "tags": [
+    "app fraud",
+    "session risk",
+    "upi"
+   ]
+  },
+  {
+   "id": "paymentsdive-bofa-sharpens-scam-fighting-strategy",
+   "title": "BofA sharpens scam-fighting strategy",
+   "url": "https://www.paymentsdive.com/news/bofa-sharpens-scam-fighting-strategy/886598/",
+   "source": "Payments Dive",
+   "kind": "news",
+   "topic": "fraud",
+   "published": "2026-12-22",
+   "added": "2026-12-24",
+   "summary": "A large US bank describes running dozens of AI fraud detection models alongside a push to deliver scam guidance at risky moments, such as home purchases or wire transfers, plus thousands of customer education sessions and new staff training. It shows that scam defense increasingly pairs model-driven detection with well-timed customer messaging, a pattern that fraud and product teams can borrow when designing interventions.",
+   "tags": [
+    "scams",
+    "customer education",
+    "ml models"
+   ]
+  },
+  {
+   "id": "stripe-database-mirroring-production-traffic",
+   "title": "Database Mirroring: How Stripe tests database changes with production traffic",
+   "url": "https://stripe.dev/blog/database-mirroring-how-stripe-tests-database-changes-with-production-traffic",
+   "source": "Stripe",
+   "kind": "blog",
+   "topic": "engineering",
+   "published": "2026-12-15",
+   "added": "2026-12-24",
+   "summary": "Stripe explains how its database proxy asynchronously replays live MongoDB traffic onto an isolated mirror shard, covering snapshot seeding, cursor and transaction mapping, and filtering mirrored writes out of change-data-capture. Testing version upgrades, tuning and smaller hardware against real payment workloads before they go live is a practical way to lower risk on the storage layer under a payments platform.",
+   "tags": [
+    "databases",
+    "testing",
+    "reliability",
+    "mongodb"
+   ]
+  },
   {
    "id": "mfj-checkerccv-card-checking-leak",
    "title": "Exposed Card-Checking Service Leaks 7.7 Million Cards It Tested on Real Checkouts",
