@@ -1,6 +1,89 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "items": [
+  {
+   "id": "americanbanker-chargeback-problem-agentic-payments",
+   "title": "There is a huge charge-back problem looming over agentic payments",
+   "url": "https://americanbanker.com/opinion/there-is-a-huge-charge-back-problem-looming-over-agentic-payments",
+   "source": "American Banker",
+   "kind": "article",
+   "topic": "fraud",
+   "published": "2026-12-24",
+   "added": "2026-12-25",
+   "summary": "This opinion column argues that when AI agents pay from stored-value accounts, consumers lack a clear dispute path, and it calls for an industry standard that traces each purchase back to the user's instruction. Dispute and evidence models for agent-initiated orders are still undefined, which leaves open questions about liability, chargeback handling and what data to log at checkout.",
+   "tags": [
+    "agentic-commerce",
+    "chargebacks",
+    "disputes"
+   ]
+  },
+  {
+   "id": "paymentsdive-moneygram-fined-over-cyberattack",
+   "title": "MoneyGram fined over cyberattack",
+   "url": "https://www.paymentsdive.com/news/moneygram-fined-over-cyberattack/886737/",
+   "source": "Payments Dive",
+   "kind": "news",
+   "topic": "fraud",
+   "published": "2026-12-23",
+   "added": "2026-12-25",
+   "summary": "New York's financial regulator fined MoneyGram $5 million after attackers posing as employees abused the IT help desk to reset credentials and reach customer data, citing a weak MFA reset process and poor third-party risk assessment. Help-desk social engineering is a recurring path to account takeover, so credential-reset flows and outsourced support deserve the same scrutiny as login and payment controls.",
+   "tags": [
+    "social-engineering",
+    "mfa",
+    "regulation",
+    "third-party-risk"
+   ]
+  },
+  {
+   "id": "pymnts-ai-puts-payment-options-shopping-shortlist",
+   "title": "AI Puts Payment Options on the Shopping Shortlist",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/ai-puts-payment-options-shopping-shortlist/",
+   "source": "PYMNTS",
+   "kind": "research",
+   "topic": "retail",
+   "published": "2026-12-22",
+   "added": "2026-12-25",
+   "summary": "PYMNTS research finds AI assistants sway where people shop more than what they buy, pushing shoppers toward unfamiliar stores, while only a minority let an agent complete the purchase and most still voice concerns. Accepted payment methods and visible fraud protection are becoming factors in whether AI-referred shoppers convert, which raises the stakes for checkout trust signals.",
+   "tags": [
+    "agentic-commerce",
+    "consumer-research",
+    "checkout"
+   ]
+  },
+  {
+   "id": "digitaltransactions-shift4-buys-westpay",
+   "title": "Shift4 Picks up Sweden's Westpay for $19.3 Million",
+   "url": "https://www.digitaltransactions.net/shift4-picks-up-swedens-westpay-for-19-3-million/",
+   "source": "Digital Transactions",
+   "kind": "news",
+   "topic": "retail",
+   "published": "2026-12-22",
+   "added": "2026-12-25",
+   "summary": "Shift4 agreed to buy Swedish processor Westpay, which serves more than 10,000 merchants, in its fifth sizable European processing deal, with closing expected in early February. Continued acquirer consolidation in in-store processing can change terminal, routing and integration options for merchants operating across markets.",
+   "tags": [
+    "acquiring",
+    "m-and-a",
+    "pos",
+    "europe"
+   ]
+  },
+  {
+   "id": "razorpay-ace-agentic-commerce-engine",
+   "title": "Launching Razorpay ACE: A Gateway to Agentic Commerce for 5,000+ Brands",
+   "url": "https://razorpay.com/blog/razorpay-ace-agentic-commerce",
+   "source": "Razorpay",
+   "kind": "blog",
+   "topic": "engineering",
+   "published": "2026-12-21",
+   "added": "2026-12-25",
+   "summary": "Razorpay launched a single integration that exposes merchant catalogs, live pricing, inventory and checkout to AI assistants, including multi-brand carts settled in one UPI payment approved in the shopper's own app. It shows one concrete architecture for agent checkout, keeping final payment approval with the consumer while delegated and pre-authorized payment frameworks are still being worked out.",
+   "tags": [
+    "agentic-commerce",
+    "upi",
+    "checkout",
+    "mcp"
+   ]
+  },
   {
    "id": "businessstandard-upi-mdr-no-rollout-date",
    "title": "UPI payments above ₹2,000: Govt gives no date for merchant fee rollout",
